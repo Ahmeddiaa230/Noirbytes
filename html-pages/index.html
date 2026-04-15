@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoirByte - Home</title>
+    <meta name="description"
+        content="Code in shadows, brilliance in light. NoirByte crafts sleek, powerful, and visually striking websites that reflect your brand identity.">
+    <meta property="og:title" content="NoirByte - Code in Shadows, Brilliance in Light">
+    <meta property="og:description" content="We craft sleek, powerful, and visually striking websites that reflect your brand identity.">
+    <meta property="og:image" content="../images/Logo Full Version RAW.png">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <img src="../images/Logo RAW.png" alt="Loading..." class="preloader-logo">
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Code Rain Background -->
+    <canvas id="codeRain"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="../images/Logo Full Version RAW.png" alt="NoirByte Logo" class="logo-image">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" data-i18n="home">Home</a></li>
+                <li><a href="about.html" data-i18n="about">About</a></li>
+                <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                <li><a href="blog.html" data-i18n="blog">Blog</a></li>
+                <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="langBtn">
+                    <i class="fas fa-globe"></i> <span>EN</span>
+                </button>
+                <div class="lang-dropdown" id="langDropdown">
+                    <button class="lang-option active" data-lang="en">English</button>
+                    <button class="lang-option" data-lang="ar">العربية</button>
+                    <button class="lang-option" data-lang="tr">Türkçe</button>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title animate-title" data-i18n="heroTitle">NoirByte</h1>
+            <p class="hero-subtitle animate-subtitle" data-i18n="heroSubtitle">Code in shadows, brilliance in light.</p>
+            <p class="hero-description animate-description" data-i18n="heroDesc">
+                We craft sleek, powerful, and visually striking websites that reflect a brand's identity with precision
+                and elegance.
+            </p>
+            <div class="hero-buttons animate-buttons">
+                <a href="projects.html" class="btn-primary" data-i18n="viewProjects">View Projects</a>
+                <a href="contact.html" class="btn-outline" data-i18n="getInTouch">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span data-i18n="scrollDown">Scroll Down</span>
+            <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value" data-target="50" data-suffix="+">0</div>
+                    <div class="stat-label" data-i18n="statProjects">Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" data-target="30" data-suffix="+">0</div>
+                    <div class="stat-label" data-i18n="statClients">Happy Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" data-target="3" data-suffix="+">0</div>
+                    <div class="stat-label" data-i18n="statYears">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" data-target="1000" data-suffix="+">0</div>
+                    <div class="stat-label" data-i18n="statCommits">Code Commits</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="section about-preview">
+        <div class="container">
+            <div class="two-col-grid">
+                <div class="content-left">
+                    <h2 class="section-title" data-i18n="aboutTitle">
+                        Where <span class="gradient-text">Creativity</span> Meets Code
+                    </h2>
+                    <p class="text-large" data-i18n="aboutDesc1">
+                        Founded in 2024 by Ahmed Diaa, NoirByte stands at the intersection of design and technology.
+                        We believe that great design isn't just seen — it's felt.
+                    </p>
+                    <p class="text-medium" data-i18n="aboutDesc2">
+                        Our journey has been driven by one belief: Real creativity happens in the dark, and true brilliance shines when it's brought to light.
+                    </p>
+                    <a href="about.html" class="btn-primary" data-i18n="learnMore">Learn More About Us</a>
+                </div>
+                <div class="content-right">
+                    <div class="glass-card">
+                        <h3 class="card-title gradient-text" data-i18n="missionTitle">Our Mission</h3>
+                        <p class="card-text" data-i18n="missionDesc">
+                            To empower brands with digital experiences that transcend aesthetics and create meaningful connections.
+                        </p>
+                        <ul class="feature-list">
+                            <li data-i18n="feat1">Modern Design</li>
+                            <li data-i18n="feat2">Clean Code</li>
+                            <li data-i18n="feat3">User-Centric</li>
+                            <li data-i18n="feat4">Performance-First</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / What We Do -->
+    <section class="section" style="background: rgba(18, 18, 18, 0.5);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="servicesTitle">What We <span class="gradient-text">Do</span></h2>
+                <p class="section-subtitle" data-i18n="servicesDesc">We deliver end-to-end digital solutions that help your brand stand out.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3 data-i18n="svc1_t">Web Design</h3>
+                    <p data-i18n="svc1_d">Beautiful, modern interfaces crafted with precision and attention to every detail.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3 data-i18n="svc2_t">Frontend Development</h3>
+                    <p data-i18n="svc2_d">Clean, performant code using the latest technologies and best practices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <h3 data-i18n="svc3_t">E-Commerce</h3>
+                    <p data-i18n="svc3_d">Complete online store solutions that convert visitors into customers.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3 data-i18n="svc4_t">Responsive Design</h3>
+                    <p data-i18n="svc4_d">Pixel-perfect experiences across every device, from desktop to mobile.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                    <h3 data-i18n="svc5_t">Performance</h3>
+                    <p data-i18n="svc5_d">Lightning-fast load times and smooth interactions that keep users engaged.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-search"></i></div>
+                    <h3 data-i18n="svc6_t">SEO Optimization</h3>
+                    <p data-i18n="svc6_d">Search-engine friendly code and structure that helps you rank higher.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="testimonialsTitle">What Clients <span class="gradient-text">Say</span></h2>
+                <p class="section-subtitle" data-i18n="testimonialsDesc">Don't just take our word for it — hear from the brands we've helped grow.</p>
+            </div>
+            <div class="testimonials-track" id="testimonialsTrack">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-i18n="test1_text">NoirByte completely transformed our online presence. The attention to detail and the quality of work exceeded all our expectations. Highly recommended!</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SM</div>
+                        <div class="testimonial-author-info">
+                            <h4 data-i18n="test1_name">Sarah Mitchell</h4>
+                            <p data-i18n="test1_role">CEO, TechVentures</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-i18n="test2_text">Working with NoirByte was a game-changer for our startup. They delivered a stunning website on time and within budget. The results speak for themselves.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AK</div>
+                        <div class="testimonial-author-info">
+                            <h4 data-i18n="test2_name">Alex Kim</h4>
+                            <p data-i18n="test2_role">Founder, StartUp Flow</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text" data-i18n="test3_text">The e-commerce platform NoirByte built for us increased our online sales by 200%. Their understanding of both design and technology is remarkable.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RL</div>
+                        <div class="testimonial-author-info">
+                            <h4 data-i18n="test3_name">Rania Laith</h4>
+                            <p data-i18n="test3_role">Marketing Director, Bloom Co.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text" data-i18n="test4_text">Professional, creative, and incredibly responsive. NoirByte is our go-to partner for all things digital. They truly understand the art of web development.</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MY</div>
+                        <div class="testimonial-author-info">
+                            <h4 data-i18n="test4_name">Mehmet Yılmaz</h4>
+                            <p data-i18n="test4_role">CTO, Digital Hub Istanbul</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav" id="testimonialNav"></div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section featured-projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="featuredTitle">Featured <span class="gradient-text">Templates</span></h2>
+                <p class="section-subtitle" data-i18n="featuredDesc">
+                    Explore our collection of web templates and see how we bring creative designs to life.
+                </p>
+            </div>
+            <div class="projects-grid">
+                <a href="../Tempalet/Elzero Tempalet/Template/index.html" target="_blank" class="project-card">
+                    <div style="aspect-ratio: 16/9; overflow: hidden;">
+                        <img loading="lazy" src="../images/Dashbord page.png" alt="Dashboard Template" class="project-image"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Dashboard</span>
+                        <h3 class="project-title">Dashboard Template</h3>
+                        <p class="project-description">
+                            Complete admin dashboard template with multiple pages and features.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">Dashboard</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="../Tempalet/Dragon 3d Tempalet/index.html" target="_blank" class="project-card">
+                    <div style="aspect-ratio: 16/9; overflow: hidden;">
+                        <img loading="lazy" src="../images/3D Dragon.png" alt="Dragon 3D Template" class="project-image"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">3D Design</span>
+                        <h3 class="project-title">Dragon 3D Template</h3>
+                        <p class="project-description">
+                            Interactive 3D dragon template with stunning visual effects.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">3D Effects</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="../Tempalet/Shoes Tempalet/index.html" target="_blank" class="project-card">
+                    <div style="aspect-ratio: 16/9; overflow: hidden;">
+                        <img loading="lazy" src="../images/Shose.png" alt="Shoes Store Template" class="project-image"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">E-Commerce</span>
+                        <h3 class="project-title">Shoes Store Template</h3>
+                        <p class="project-description">
+                            Modern e-commerce template for shoe store with product showcase.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">E-Commerce</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="text-center">
+                <a href="projects.html" class="btn-outline" data-i18n="viewAll">View All Templates</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="glass-card cta-card">
+                <h2 class="cta-title" data-i18n="ctaTitle">Ready to Start Your Project?</h2>
+                <p class="cta-text" data-i18n="ctaDesc">
+                    Let's collaborate and create something extraordinary together. Your vision, our expertise.
+                </p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-primary" data-i18n="getStarted">Get Started</a>
+                    <a href="projects.html" class="btn-ghost" data-i18n="seeWork">See Our Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img loading="lazy" src="../images/Logo Full Version RAW.png" alt="NoirByte" class="footer-logo">
+                    <p class="footer-description" data-i18n="footerDesc">
+                        Code in shadows, brilliance in light. We craft sleek, powerful, and visually striking websites.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://github.com/Ahmeddiaa230" target="_blank" class="social-link"
+                            aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/ahmed-diaaeldeen/" target="_blank" class="social-link"
+                            aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/rabaoay?s=21&t=RsejTfMtkwZaqLsnPBqTOQ" target="_blank"
+                            class="social-link" aria-label="X Profile"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="mailto:ahmeddiaa230@gmail.com" class="social-link" aria-label="Email"><i
+                                class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 data-i18n="footerNav">Navigation</h4>
+                        <ul>
+                            <li><a href="index.html" data-i18n="home">Home</a></li>
+                            <li><a href="about.html" data-i18n="about">About</a></li>
+                            <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                            <li><a href="blog.html" data-i18n="blog">Blog</a></li>
+                            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 data-i18n="footerQuick">Quick Links</h4>
+                        <ul>
+                            <li><a href="experience.html" data-i18n="footerExp">Experience</a></li>
+                            <li><a href="education.html" data-i18n="footerEdu">Education</a></li>
+                            <li class="dropdown-container">
+                                <a href="#" class="dropdown-trigger" data-i18n="footerResume">Resume <i class="fas fa-chevron-down"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-en.pdf" target="_blank"><i
+                                                class="fas fa-file-pdf"></i> Resume - En</a></li>
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-ar.pdf" target="_blank"><i
+                                                class="fas fa-file-pdf"></i> Resume - Ar</a></li>
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-tr.pdf" target="_blank"><i
+                                                class="fas fa-file-pdf"></i> Resume - Tr</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">© 2024 NoirByte. Founded by Ahmed Diaa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+        </svg>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/905523719166" target="_blank" class="whatsapp-float" aria-label="Contact us on WhatsApp">
+        <svg viewBox="0 0 32 32" fill="currentColor">
+            <path
+                d="M16 0C7.163 0 0 7.163 0 16c0 2.825.738 5.488 2.037 7.813L0 32l8.375-2.213C10.7 31.262 13.288 32 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333c-2.488 0-4.837-.675-6.837-1.85l-.488-.288-5.05 1.325 1.35-4.9-.313-.5C3.35 20.85 2.667 18.488 2.667 16 2.667 8.65 8.65 2.667 16 2.667S29.333 8.65 29.333 16 23.35 29.333 16 29.333zm7.338-9.987c-.4-.2-2.363-1.163-2.738-1.3-.363-.137-.625-.2-.888.2-.262.4-1.025 1.3-1.25 1.563-.225.262-.45.3-.85.1-.4-.2-1.687-.625-3.213-2-.188-.175-1.825-1.65-2.088-2.25-.237-.563-.025-.875.175-1.15.175-.263.4-.688.6-1.025.2-.35.263-.588.4-.975.138-.4.063-.75-.025-1.05-.1-.3-.9-2.163-1.225-2.963-.325-.775-.65-.675-.9-.688H9.6c-.25 0-.65.1-1 .5-.35.4-1.338 1.3-1.338 3.175s1.375 3.675 1.563 3.937c.2.263 2.725 4.163 6.6 5.838.925.4 1.65.638 2.213.812.925.3 1.775.263 2.45.163.75-.113 2.363-.975 2.688-1.913.325-.95.325-1.75.225-1.913-.1-.15-.35-.25-.75-.45z" />
+        </svg>
+    </a>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

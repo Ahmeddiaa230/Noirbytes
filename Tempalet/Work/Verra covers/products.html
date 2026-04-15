@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Verra Covers</title>
+    <meta name="description" content="Explore our comprehensive range of pool cover systems, outdoor enclosures, and balcony solutions. Professional quality products for all your protection needs.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/Logo.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <h1>Pool Covers</h1>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-en="Home" data-tr="Ana Sayfa">Home</a></li>
+                <li><a href="about.html" data-en="About" data-tr="Hakkımızda">About</a></li>
+                <li><a href="products.html" class="active" data-en="Products" data-tr="Ürünler">Products</a></li>
+                <li><a href="contact.html" data-en="Contact" data-tr="İletişim">Contact</a></li>
+                <li><a href="VERRACOVERS Catalog.pdf" target="_blank" class="catalog-button" data-en="Catalog" data-tr="Katalog">Catalog</a></li>
+            </ul>
+            
+            <div class="language-switcher">
+                <button class="lang-btn active" onclick="switchLanguage('en')">EN</button>
+                <button class="lang-btn" onclick="switchLanguage('tr')">TR</button>
+            </div>
+            
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" style="background-image: url('images/Pool-Solutions16.jpeg'); background-size: cover; background-position: center;">
+            <div class="hero-content">
+                <h1 data-en="Our Products" data-tr="Ürünlerimiz">Our Products</h1>
+                <p data-en="Discover our comprehensive range of pool cover systems, outdoor enclosures, and balcony solutions designed for Turkish climate conditions." data-tr="Türkiye iklim koşulları için tasarlanmış kapsamlı havuz kapatma sistemleri, açık hava kapatma sistemleri ve balkon çözümleri yelpazemizi keşfedin.">Discover our comprehensive range of pool cover systems, outdoor enclosures, and balcony solutions designed for Turkish climate conditions.</p>
+            </div>
+        </section>
+
+        <!-- Product Categories Section -->
+        <section class="section">
+            <h2 class="section-title" data-en="Our Product Categories" data-tr="Ürün Kategorilerimiz">Our Product Categories</h2>
+            <p class="text-center mb-4" data-en="Explore our comprehensive range of pool cover systems, outdoor enclosures, and balcony solutions designed for Turkish climate conditions." data-tr="Türkiye iklim koşulları için tasarlanmış kapsamlı havuz kapatma sistemleri, açık hava kapatma sistemleri ve balkon çözümleri yelpazemizi keşfedin.">Explore our comprehensive range of pool cover systems, outdoor enclosures, and balcony solutions designed for Turkish climate conditions.</p>
+            
+            <div class="product-grid centered">
+                <div class="product-card">
+                    <img src="images/Pool-Solutions.jpeg" alt="Pool Cover Systems">
+                    <div class="product-info">
+                        <h3 data-en="Pool Cover Systems" data-tr="Havuz Kapatma Sistemleri">Pool Cover Systems</h3>
+                        <p data-en="Professional pool cover solutions designed to protect your swimming pool from harsh weather conditions, debris, and UV damage." data-tr="Yüzme havuzunuzu sert hava koşullarından, döküntülerden ve UV hasarından korumak için tasarlanmış profesyonel havuz kapatma çözümleri.">Professional pool cover solutions designed to protect your swimming pool from harsh weather conditions, debris, and UV damage.</p>
+                        <a href="pool.html" class="cta-button" data-en="View Pool Products" data-tr="Havuz Ürünlerini Görüntüle">View Pool Products</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="images/Outdoor-Living.jpeg" alt="Outdoor Enclosure Systems">
+                    <div class="product-info">
+                        <h3 data-en="Outdoor Enclosure Systems" data-tr="Açık Hava Kapatma Sistemleri">Outdoor Enclosure Systems</h3>
+                        <p data-en="Protect your outdoor furniture, equipment, and spaces with our weather-resistant enclosure systems." data-tr="Açık hava mobilyalarınızı, ekipmanlarınızı ve alanlarınızı hava koşullarına dayanıklı kapatma sistemlerimizle koruyun.">Protect your outdoor furniture, equipment, and spaces with our weather-resistant enclosure systems.</p>
+                        <a href="outdoor.html" class="cta-button" data-en="View Outdoor Products" data-tr="Açık Hava Ürünlerini Görüntüle">View Outdoor Products</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="images/Balcony-Solutions.jpeg" alt="Balcony Systems">
+                    <div class="product-info">
+                        <h3 data-en="Balcony Systems" data-tr="Balkon Sistemleri">Balcony Systems</h3>
+                        <p data-en="Transform your balcony into a protected, usable space with our innovative enclosure solutions for residential and commercial buildings." data-tr="Konut ve ticari binalar için yenilikçi kapatma çözümlerimizle balkonunuzu korunmuş, kullanılabilir bir alana dönüştürün.">Transform your balcony into a protected, usable space with our innovative enclosure solutions for residential and commercial buildings.</p>
+                        <a href="balcony.html" class="cta-button" data-en="View Balcony Products" data-tr="Balkon Ürünlerini Görüntüle">View Balcony Products</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section features">
+            <h2 class="section-title" data-en="Why Choose Our Products?" data-tr="Neden Ürünlerimizi Seçmelisiniz?">Why Choose Our Products?</h2>
+            <div class="feature-grid centered">
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="images/Weather-Resistant.jpeg" alt="Polycarbonate Panels"></div>
+                    <h3 data-en="Weather Resistant" data-tr="Hava Koşullarına Dayanıklı">Weather Resistant</h3>
+                    <p data-en="All our products are designed to withstand Turkish climate conditions including extreme temperatures, UV exposure, and heavy rainfall." data-tr="Tüm ürünlerimiz aşırı sıcaklıklar, UV maruziyeti ve yoğun yağış dahil olmak üzere Türkiye iklim koşullarına dayanacak şekilde tasarlanmıştır.">All our products are designed to withstand Turkish climate conditions including extreme temperatures, UV exposure, and heavy rainfall.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="images/Aluminium.jpg" alt="6060 T66 Aluminum"></div>
+                    <h3 data-en="Premium Materials" data-tr="Premium Malzemeler">Premium Materials</h3>
+                    <p data-en="High-quality materials including UV-resistant fabrics, reinforced stitching, and durable hardware for long-lasting performance." data-tr="Uzun süreli performans için UV dayanıklı kumaşlar, güçlendirilmiş dikiş ve dayanıklı donanım dahil yüksek kaliteli malzemeler.">High-quality materials including UV-resistant fabrics, reinforced stitching, and durable hardware for long-lasting performance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="images/Custom Design.jpg" alt="Stainless Steel Fasteners"></div>
+                    <h3 data-en="Custom Design" data-tr="Özel Tasarım">Custom Design</h3>
+                    <p data-en="Tailored solutions designed to fit your specific requirements, space constraints, and aesthetic preferences." data-tr="Spesifik gereksinimlerinize, alan kısıtlamalarınıza ve estetik tercihlerinize uygun özel çözümler.">Tailored solutions designed to fit your specific requirements, space constraints, and aesthetic preferences.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 data-en="Verra Covers" data-tr="Verra Covers">Verra Covers</h3>
+                <p data-en="Professional pool cover systems and outdoor enclosure solutions for Turkish market." data-tr="Türkiye pazarı için profesyonel havuz kapatma sistemleri ve açık hava kapatma çözümleri.">Professional pool cover systems and outdoor enclosure solutions for Turkish market.</p>
+            </div>
+            <div class="footer-section">
+                <h3 data-en="Quick Links" data-tr="Hızlı Bağlantılar">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-tr="Ana Sayfa">Home</a></li>
+                    <li><a href="about.html" data-en="About" data-tr="Hakkımızda">About</a></li>
+                    <li><a href="products.html" data-en="Products" data-tr="Ürünler">Products</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-tr="İletişim">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3 data-en="Contact Info" data-tr="İletişim Bilgileri">Contact Info</h3>
+                <p>+90 (555) 123 45 67</p>
+                <p>sales@poolcovers.com</p>
+                <p>info@poolcovers.com</p>
+            </div>
+            <div class="footer-section">
+                <h3 data-en="Resources" data-tr="Kaynaklar">Resources</h3>
+                <ul>
+                    <li><a href="VERRACOVERS Catalog.pdf" target="_blank" class="catalog-button" data-en="Product Catalog" data-tr="Ürün Kataloğu">Product Catalog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-en="&copy; 2024 Verra Covers. All rights reserved." data-tr="&copy; 2024 Verra Covers. Tüm hakları saklıdır.">&copy; 2024 Verra Covers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/905551234567" class="whatsapp-button" target="_blank" title="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

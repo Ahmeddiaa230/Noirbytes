@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Socotry</title>
+    <meta name="description" content="Get in touch with TechCorp Industries. Contact our sales team for quotes and technical support.">
+    <meta property="og:title" content="Contact Us - Socotry">
+    <meta property="og:description" content="Get in touch with TechCorp Industries. Contact our sales team for quotes and technical support.">
+    <meta property="og:image" content="assets/img/logo.png">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="assets/img/logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/img/Socotry-logo.jpg" alt="Socotry" class="logo-img">
+                </div>
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="products.html" class="nav-link">Products</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="cart-toggle" aria-label="Shopping cart" id="cartToggle">
+                        <i class="fa-solid fa-cart-shopping cart-icon"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" id="mobileMenuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Page Header -->
+        <section class="page-header" role="banner">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Get in touch with our team for quotes, support, and inquiries</p>
+            </div>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-section">
+                        <h2>Send us a Message</h2>
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" class="form-input" required aria-describedby="name-error">
+                                <div class="form-error" id="name-error" role="alert"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" class="form-input" required aria-describedby="email-error">
+                                <div class="form-error" id="email-error" role="alert"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone <span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" class="form-input" required aria-describedby="phone-error">
+                                <div class="form-error" id="phone-error" role="alert"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="company" class="form-label">Company</label>
+                                <input type="text" id="company" name="company" class="form-input" aria-describedby="company-error">
+                                <div class="form-error" id="company-error" role="alert"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" class="form-textarea" rows="5" required aria-describedby="message-error"></textarea>
+                                <div class="form-error" id="message-error" role="alert"></div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading" style="display: none;">Sending...</span>
+                            </button>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div id="formSuccess" class="form-success" style="display: none;" role="alert">
+                            <h3>Thank you for your message!</h3>
+                            <p>We've received your inquiry and will get back to you within 24 hours.</p>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="contact-info-section">
+                        <h2>Get in Touch</h2>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-info-content">
+                                    <h3>Address</h3>
+                                    <p>123 Industrial Boulevard<br>
+                                    Tech City, TC 12345<br>
+                                    United States</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-info-content">
+                                    <h3>Phone</h3>
+                                    <p>Main: +1 (555) 123-4567<br>
+                                    Sales: +1 (555) 123-4568<br>
+                                    Support: +1 (555) 123-4569</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-info-content">
+                                    <h3>Email</h3>
+                                    <p>General: info@techcorp.com<br>
+                                    Sales: sales@techcorp.com<br>
+                                    Support: support@techcorp.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="contact-info-content">
+                                    <h3>Business Hours</h3>
+                                    <p>Monday - Friday: 8:00 AM - 6:00 PM<br>
+                                    Saturday: 9:00 AM - 4:00 PM<br>
+                                    Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map Placeholder -->
+                        <div class="map-placeholder">
+                            <div class="map-content">
+                                <h3>Find Us</h3>
+                                <p><i class="fa-solid fa-map-location-dot"></i> Interactive map coming soon</p>
+                                <div class="map-image">
+                                    <img src="https://picsum.photos/400/300?random=map" alt="Map placeholder" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Socotry</h3>
+                    <p>Your trusted partner in industrial manufacturing solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>✉️ sales@techcorp.com</p>
+                    <p>📍 Industrial District, Tech City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Socotry. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal" role="dialog" aria-labelledby="cartModalTitle" aria-hidden="true">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2 id="cartModalTitle">Shopping Cart</h2>
+                <button class="cart-close" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-modal-body" id="cartModalBody">
+                <!-- Cart items will be populated by JavaScript -->
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total" id="cartTotal">Total: $0.00</div>
+                <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true">
+        <span id="toastMessage"></span>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

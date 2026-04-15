@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socotry - Industrial Solutions & Manufacturing</title>
+    <meta name="description" content="Leading provider of industrial machines and spare parts. Quality manufacturing solutions for businesses worldwide.">
+    <meta property="og:title" content="Socotry - Industrial Solutions & Manufacturing">
+    <meta property="og:description" content="Leading provider of industrial machines and spare parts. Quality manufacturing solutions for businesses worldwide.">
+    <meta property="og:image" content="assets/img/Socotry-logo.jpg">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="assets/img/logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/img/Socotry-logo.jpg" alt="Socotry" class="logo-img">
+                </div>
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+                        <li><a href="products.html" class="nav-link">Products</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="cart-toggle" aria-label="Shopping cart" id="cartToggle">
+                        <i class="fa-solid fa-cart-shopping cart-icon"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" id="mobileMenuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" role="banner">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img src="https://picsum.photos/1920/800?random=1" alt="Industrial manufacturing facility" class="hero-bg-image" loading="eager">
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <span class="hero-badge">
+                            <i class="fa-solid fa-industry"></i> Industrial Leader Since 1995
+                        </span>
+                        <h1 class="hero-title">Industrial Solutions & Manufacturing Excellence</h1>
+                        <p class="hero-description">
+                            Socotry delivers cutting-edge industrial machines and premium spare parts 
+                            to businesses worldwide. Our commitment to quality and innovation drives manufacturing 
+                            success across diverse industries.
+                        </p>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Products</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Machines</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">450+</div>
+                                <div class="stat-label">Spare Parts</div>
+                            </div>
+                        </div>
+                        <div class="hero-actions">
+                            <a href="products.html" class="btn btn-primary btn-large" role="button">
+                                <i class="fa-solid fa-shopping-bag"></i> View Products
+                            </a>
+                            <a href="contact.html" class="btn btn-secondary btn-large" role="button">
+                                <i class="fa-solid fa-message"></i> Get Quote
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Preview -->
+        <section class="contact-preview">
+            <div class="container">
+                <div class="contact-preview-content">
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                        <div class="contact-info">
+                            <strong>Phone</strong>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <div class="contact-info">
+                            <strong>Email</strong>
+                            <span>sales@techcorp.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                        <div class="contact-info">
+                            <strong>Location</strong>
+                            <span>Industrial District, Tech City</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products & Parts -->
+        <section class="featured-products" role="region" aria-labelledby="featured-title">
+            <div class="container">
+                <h2 id="featured-title" class="section-title">Featured Products & Popular Parts</h2>
+                
+                <!-- Featured Machines -->
+                <div class="featured-section">
+                    <div class="featured-header">
+                        <h3><i class="fa-solid fa-fire"></i> Featured Machines</h3>
+                        <a href="products.html?category=machine" class="view-all-link">View All Machines <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="featured-grid" id="featuredMachines">
+                        <!-- Featured machines will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Popular Spare Parts -->
+                <div class="featured-section">
+                    <div class="featured-header">
+                        <h3><i class="fa-solid fa-star"></i> Popular Spare Parts</h3>
+                        <a href="products.html?category=spare" class="view-all-link">View All Parts <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="featured-grid" id="popularParts">
+                        <!-- Popular parts will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Quick Categories -->
+                <div class="quick-categories">
+                    <h3>Quick Access Categories</h3>
+                    <div class="category-links">
+                        <a href="products.html?category=machine&sort=price-asc" class="category-link">
+                            <span class="category-icon"><i class="fa-solid fa-wrench"></i></span>
+                            <span class="category-text">
+                                <strong>Budget Machines</strong>
+                                <small>Starting from $15,000</small>
+                            </span>
+                        </a>
+                        <a href="products.html?category=spare&sort=name-asc" class="category-link">
+                            <span class="category-icon"><i class="fa-solid fa-gears"></i></span>
+                            <span class="category-text">
+                                <strong>Essential Parts</strong>
+                                <small>Most requested items</small>
+                            </span>
+                        </a>
+                        <a href="products.html?category=machine&sort=price-desc" class="category-link">
+                            <span class="category-icon"><i class="fa-solid fa-industry"></i></span>
+                            <span class="category-text">
+                                <strong>Premium Equipment</strong>
+                                <small>High-end solutions</small>
+                            </span>
+                        </a>
+                        <a href="products.html?category=spare&sort=price-asc" class="category-link">
+                            <span class="category-icon"><i class="fa-solid fa-tag"></i></span>
+                            <span class="category-text">
+                                <strong>Value Parts</strong>
+                                <small>Best price deals</small>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Values -->
+        <section class="values" role="region" aria-labelledby="values-title">
+            <div class="container">
+                        <h2 id="values-title" class="section-title">Why Choose Socotry</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3>Quality Assurance</h3>
+                        <p>ISO 9001 certified manufacturing with rigorous quality control processes ensuring every product meets the highest standards.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Reliable Support</h3>
+                        <p>24/7 technical support and comprehensive warranty coverage to keep your operations running smoothly.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                            </svg>
+                        </div>
+                        <h3>Innovation Focus</h3>
+                        <p>Continuous research and development to bring you the latest in industrial technology and manufacturing solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Socotry</h3>
+                    <p>Your trusted partner in industrial manufacturing solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fa-solid fa-envelope"></i> sales@techcorp.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Industrial District, Tech City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Socotry. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal" role="dialog" aria-labelledby="cartModalTitle" aria-hidden="true">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2 id="cartModalTitle">Shopping Cart</h2>
+                <button class="cart-close" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-modal-body" id="cartModalBody">
+                <!-- Cart items will be populated by JavaScript -->
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total" id="cartTotal">Total: $0.00</div>
+                <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true">
+        <span id="toastMessage"></span>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

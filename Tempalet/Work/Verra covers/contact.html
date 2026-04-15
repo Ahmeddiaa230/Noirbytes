@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Verra Covers</title>
+    <meta name="description" content="Get in touch with Verra Covers for pool cover systems and outdoor enclosure solutions. Contact information, location, and support details.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="images/Logo.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <h1>Pool Covers</h1>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" data-en="Home" data-tr="Ana Sayfa">Home</a></li>
+                <li><a href="about.html" data-en="About" data-tr="Hakkımızda">About</a></li>
+                <li><a href="products.html" data-en="Products" data-tr="Ürünler">Products</a></li>
+                <li><a href="contact.html" class="active" data-en="Contact" data-tr="İletişim">Contact</a></li>
+                <li><a href="VERRACOVERS Catalog.pdf" target="_blank" class="catalog-button" data-en="Catalog" data-tr="Katalog">Catalog</a></li>
+            </ul>
+            
+            <div class="language-switcher">
+                <button class="lang-btn active" onclick="switchLanguage('en')">EN</button>
+                <button class="lang-btn" onclick="switchLanguage('tr')">TR</button>
+            </div>
+            
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" style="background-image: url('images/pool-solutions27.jpeg'); background-size: cover; background-position: center;">
+            <div class="hero-content">
+                <h1 data-en="Contact Us" data-tr="İletişim">Contact Us</h1>
+                <p data-en="Ready to transform your outdoor space? Our expert team is here to provide personalized solutions for your pool cover and enclosure needs. Get your free consultation today!" data-tr="Açık hava alanınızı dönüştürmeye hazır mısınız? Uzman ekibimiz havuz örtüsü ve kapatma ihtiyaçlarınız için kişiselleştirilmiş çözümler sunmak için burada. Bugün ücretsiz danışmanlığınızı alın!">Ready to transform your outdoor space? Our expert team is here to provide personalized solutions for your pool cover and enclosure needs. Get your free consultation today!</p>
+            </div>
+        </section>
+
+        <!-- Contact Information Section -->
+        <section class="section">
+            <h2 class="section-title" data-en="Get In Touch" data-tr="İletişime Geçin">Get In Touch</h2>
+            <div class="contact-info centered">
+                <div class="contact-card">
+                    <h3 data-en="Sales Department" data-tr="Satış Departmanı">Sales Department</h3>
+                    <p data-en="Our dedicated sales team provides expert guidance on product selection, custom solutions, and pricing. We're committed to finding the perfect solution for your specific needs and budget." data-tr="Uzman satış ekibimiz ürün seçimi, özel çözümler ve fiyatlandırma konusunda uzman rehberlik sağlar. Spesifik ihtiyaçlarınız ve bütçeniz için mükemmel çözümü bulmaya kararlıyız.">Our dedicated sales team provides expert guidance on product selection, custom solutions, and pricing. We're committed to finding the perfect solution for your specific needs and budget.</p>
+                    <p><strong data-en="Phone:" data-tr="Telefon:">Phone:</strong> +90 (555) 123 45 67</p>
+                    <p><strong data-en="Email:" data-tr="E-posta:">Email:</strong> <a href="mailto:sales@poolcovers.com">sales@poolcovers.com</a></p>
+                    <p><strong data-en="WhatsApp:" data-tr="WhatsApp:">WhatsApp:</strong> <a href="https://wa.me/905551234567" target="_blank">+90 555 888 77 31</a></p>
+                </div>
+                <div class="contact-card">
+                    <h3 data-en="Customer Support" data-tr="Müşteri Desteği">Customer Support</h3>
+                    <p data-en="Our customer support team is here to assist you with any questions, concerns, or service requests. We provide comprehensive support throughout your entire customer journey, from initial inquiry to post-installation care." data-tr="Müşteri destek ekibimiz herhangi bir soru, endişe veya hizmet talebi konusunda size yardımcı olmak için burada. İlk sorgulamadan kurulum sonrası bakıma kadar tüm müşteri yolculuğunuz boyunca kapsamlı destek sağlıyoruz.">Our customer support team is here to assist you with any questions, concerns, or service requests. We provide comprehensive support throughout your entire customer journey, from initial inquiry to post-installation care.</p>
+                    <p><strong data-en="Phone:" data-tr="Telefon:">Phone:</strong> +90 (555) 888 77 32</p>
+                    <p><strong data-en="Email:" data-tr="E-posta:">Email:</strong> <a href="mailto:info@poolcovers.com">info@poolcovers.com</a></p>
+                    <p><strong data-en="Hours:" data-tr="Çalışma Saatleri:">Hours:</strong> <span data-en="Mon-Fri: 9:00-18:00" data-tr="Pzt-Cum: 09:00-18:00">Mon-Fri: 9:00-18:00</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="section features">
+            <h2 class="section-title" data-en="Send Us a Message" data-tr="Bize Mesaj Gönderin">Send Us a Message</h2>
+            <div class="contact-info centered">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" data-en="Full Name:" data-tr="Ad Soyad:">Full Name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-en="Email:" data-tr="E-posta:">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-en="Phone:" data-tr="Telefon:">Phone:</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" data-en="Subject:" data-tr="Konu:">Subject:</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" data-en="Select a subject" data-tr="Bir konu seçin">Select a subject</option>
+                                <option value="pool-covers" data-en="Pool Cover Systems" data-tr="Havuz Kapatma Sistemleri">Pool Cover Systems</option>
+                                <option value="outdoor-enclosures" data-en="Outdoor Enclosures" data-tr="Açık Hava Kapatma Sistemleri">Outdoor Enclosures</option>
+                                <option value="balcony-systems" data-en="Balcony Systems" data-tr="Balkon Sistemleri">Balcony Systems</option>
+                                <option value="installation" data-en="Installation Service" data-tr="Kurulum Hizmeti">Installation Service</option>
+                                <option value="maintenance" data-en="Maintenance Support" data-tr="Bakım Desteği">Maintenance Support</option>
+                                <option value="other" data-en="Other" data-tr="Diğer">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-en="Message:" data-tr="Mesaj:">Message:</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" data-en="Send Message" data-tr="Mesaj Gönder">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="section">
+            <h2 class="section-title" data-en="Our Location" data-tr="Konumumuz">Our Location</h2>
+            <div class="contact-info centered">
+                <div class="contact-card">
+                    <h3 data-en="Office Address" data-tr="Ofis Adresi">Office Address</h3>
+                    <p data-en="Visit our state-of-the-art showroom and office to experience our premium pool cover systems firsthand. Our experts are ready to provide personalized consultations and demonstrate our latest innovations in outdoor protection solutions." data-tr="Premium havuz örtü sistemlerimizi bizzat deneyimlemek için son teknoloji showroom ve ofisimizi ziyaret edin. Uzmanlarımız kişiselleştirilmiş danışmanlık sağlamaya ve açık hava koruma çözümlerindeki en son yeniliklerimizi göstermeye hazır.">Visit our state-of-the-art showroom and office to experience our premium pool cover systems firsthand. Our experts are ready to provide personalized consultations and demonstrate our latest innovations in outdoor protection solutions.</p>
+                    <p><strong data-en="Address:" data-tr="Adres:">Address:</strong></p>
+                    <p>Verra Covers<br>
+                    Kavaklı Mah., Kosova Cd., No:13/6<br>
+                    Beylikdüzü/İstanbul, Turkey<br>
+                    <small data-en="*Appointment recommended for showroom visits" data-tr="*Showroom ziyaretleri için randevu önerilir">*Appointment recommended for showroom visits</small></p>
+                </div>
+                <div class="contact-card">
+                    <h3 data-en="Business Hours" data-tr="İş Saatleri">Business Hours</h3>
+                    <p><strong data-en="Monday - Friday:" data-tr="Pazartesi - Cuma:">Monday - Friday:</strong> 9:00 AM - 6:00 PM</p>
+                    <p><strong data-en="Saturday:" data-tr="Cumartesi:">Saturday:</strong> 10:00 AM - 2:00 PM</p>
+                    <p><strong data-en="Sunday:" data-tr="Pazar:">Sunday:</strong> <span data-en="Closed" data-tr="Kapalı">Closed</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Google Maps Section -->
+        <section class="section features">
+            <h2 class="section-title" data-en="Find Us on Map" data-tr="Haritada Bizi Bulun">Find Us on Map</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3011.7626357400254!2d28.63935092341457!3d40.98667817135371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14b55f2df9b70de7%3A0xe6cd3397eb3ea2e8!2sVerra%20covers!5e0!3m2!1sar!2str!4v1757844227363!5m2!1sar!2str" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <!-- Why Contact Us Section -->
+        <section class="section">
+            <h2 class="section-title" data-en="Why Contact Us?" data-tr="Neden Bizimle İletişime Geçmelisiniz?">Why Contact Us?</h2>
+            <div class="feature-grid centered">
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="images/Free Consultation.jpg" alt="Free Consultation"></div>
+                    <h3 data-en="Free Consultation" data-tr="Ücretsiz Danışmanlık">Free Consultation</h3>
+                    <p data-en="Schedule a complimentary consultation with our pool cover specialists. We'll analyze your specific requirements, climate conditions, and budget to recommend the optimal solution that maximizes protection and value." data-tr="Havuz örtü uzmanlarımızla ücretsiz danışmanlık randevusu alın. Spesifik gereksinimlerinizi, iklim koşullarınızı ve bütçenizi analiz ederek korumayı ve değeri maksimize eden optimal çözümü önereceğiz.">Schedule a complimentary consultation with our pool cover specialists. We'll analyze your specific requirements, climate conditions, and budget to recommend the optimal solution that maximizes protection and value.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="images/Free-Site-Survey.jpg" alt="Free Site Survey"></div>
+                    <h3 data-en="Free Site Survey" data-tr="Ücretsiz Sahada İnceleme">Free Site Survey</h3>
+                    <p data-en="Our certified technicians conduct comprehensive on-site assessments to ensure perfect fit and optimal performance. We evaluate pool dimensions, surrounding environment, access points, and local weather patterns to design the ideal protection system." data-tr="Sertifikalı teknisyenlerimiz mükemmel uyum ve optimal performans sağlamak için kapsamlı saha değerlendirmeleri yapar. Havuz boyutları, çevresel ortam, erişim noktaları ve yerel hava durumu kalıplarını değerlendirerek ideal koruma sistemini tasarlarız.">Our certified technicians conduct comprehensive on-site assessments to ensure perfect fit and optimal performance. We evaluate pool dimensions, surrounding environment, access points, and local weather patterns to design the ideal protection system.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="images/competitive-pricing.jpg" alt="Competitive Pricing"></div>
+                    <h3 data-en="Competitive Pricing" data-tr="Rekabetçi Fiyatlandırma">Competitive Pricing</h3>
+                    <p data-en="Benefit from our competitive pricing structure with complete transparency. Our detailed quotes include all materials, labor, and services with no hidden fees. We also offer flexible payment options and financing solutions to make your investment affordable." data-tr="Tam şeffaflıkla rekabetçi fiyatlandırma yapımızdan yararlanın. Detaylı tekliflerimiz gizli ücret olmadan tüm malzemeleri, işçiliği ve hizmetleri içerir. Ayrıca yatırımınızı uygun fiyatlı hale getirmek için esnek ödeme seçenekleri ve finansman çözümleri sunuyoruz.">Benefit from our competitive pricing structure with complete transparency. Our detailed quotes include all materials, labor, and services with no hidden fees. We also offer flexible payment options and financing solutions to make your investment affordable.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><img src="images/fast-delivery.jpg" alt="Fast Delivery"></div>
+                    <h3 data-en="Fast Delivery" data-tr="Hızlı Teslimat">Fast Delivery</h3>
+                    <p data-en="Experience our streamlined delivery and professional installation process. Our experienced team ensures minimal disruption to your daily routine while providing efficient, quality installation that gets your pool cover system operational quickly and safely." data-tr="Akıcı teslimat ve profesyonel kurulum sürecimizi deneyimleyin. Deneyimli ekibimiz günlük rutininizde minimum kesinti sağlarken havuz örtü sisteminizi hızlı ve güvenli bir şekilde çalışır hale getiren verimli, kaliteli kurulum sağlar.">Experience our streamlined delivery and professional installation process. Our experienced team ensures minimal disruption to your daily routine while providing efficient, quality installation that gets your pool cover system operational quickly and safely.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 data-en="Verra Covers" data-tr="Verra Covers">Verra Covers</h3>
+                <p data-en="Professional pool cover systems and outdoor enclosure solutions for Turkish market." data-tr="Türkiye pazarı için profesyonel havuz kapatma sistemleri ve açık hava kapatma çözümleri.">Professional pool cover systems and outdoor enclosure solutions for Turkish market.</p>
+            </div>
+            <div class="footer-section">
+                <h3 data-en="Quick Links" data-tr="Hızlı Bağlantılar">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-tr="Ana Sayfa">Home</a></li>
+                    <li><a href="about.html" data-en="About" data-tr="Hakkımızda">About</a></li>
+                    <li><a href="products.html" data-en="Products" data-tr="Ürünler">Products</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-tr="İletişim">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3 data-en="Contact Info" data-tr="İletişim Bilgileri">Contact Info</h3>
+                <p>+90 (555) 123 45 67</p>
+                <p>sales@poolcovers.com</p>
+                <p>info@poolcovers.com</p>
+            </div>
+            <div class="footer-section">
+                <h3 data-en="Resources" data-tr="Kaynaklar">Resources</h3>
+                <ul>
+                    <li><a href="VERRACOVERS Catalog.pdf" target="_blank" class="catalog-button" data-en="Product Catalog" data-tr="Ürün Kataloğu">Product Catalog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-en="&copy; 2024 Verra Covers. All rights reserved." data-tr="&copy; 2024 Verra Covers. Tüm hakları saklıdır.">&copy; 2024 Verra Covers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/905551234567" class="whatsapp-button" target="_blank" title="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

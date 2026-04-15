@@ -1,0 +1,195 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "CNC Milling Machine",
+      "category": "machine",
+      "price": 47250.00,
+      "description": "High-performance CNC milling machine designed for industrial manufacturing applications. Features advanced automation and precision control systems.",
+      "imageUrl": "https://picsum.photos/400/300?random=1",
+      "specs": {
+        "Power": "25kW",
+        "Weight": "1200kg",
+        "Dimensions": "3m x 2m x 2m",
+        "Warranty": "2 years",
+        "Certification": "ISO 9001"
+      },
+      "features": [
+        "Advanced automation controls",
+        "High precision machining",
+        "Energy efficient operation",
+        "Easy maintenance access"
+      ],
+      "slug": "cnc-milling-machine-1",
+      "relatedMachineId": null
+    },
+    {
+      "id": 2,
+      "name": "Industrial Lathe",
+      "category": "machine",
+      "price": 41500.00,
+      "description": "High-performance Industrial lathe designed for industrial manufacturing applications. Features advanced automation and precision control systems.",
+      "imageUrl": "https://picsum.photos/400/300?random=2",
+      "specs": {
+        "Power": "30kW",
+        "Weight": "1500kg",
+        "Dimensions": "4m x 1.5m x 1.8m",
+        "Warranty": "2 years",
+        "Certification": "ISO 9001"
+      },
+      "features": [
+        "Advanced automation controls",
+        "High precision machining",
+        "Energy efficient operation",
+        "Easy maintenance access"
+      ],
+      "slug": "industrial-lathe-2",
+      "relatedMachineId": null
+    },
+    {
+      "id": 3,
+      "name": "Hydraulic Press",
+      "category": "machine",
+      "price": 28500.00,
+      "description": "High-performance Hydraulic press designed for industrial manufacturing applications. Features advanced automation and precision control systems.",
+      "imageUrl": "https://picsum.photos/400/300?random=3",
+      "specs": {
+        "Power": "20kW",
+        "Weight": "800kg",
+        "Dimensions": "2.5m x 2m x 2.5m",
+        "Warranty": "2 years",
+        "Certification": "ISO 9001"
+      },
+      "features": [
+        "Advanced automation controls",
+        "High precision machining",
+        "Energy efficient operation",
+        "Easy maintenance access"
+      ],
+      "slug": "hydraulic-press-3",
+      "relatedMachineId": null
+    },
+    {
+      "id": 4,
+      "name": "Laser Cutting System",
+      "category": "machine",
+      "price": 92000.00,
+      "description": "High-performance Laser cutting system designed for industrial manufacturing applications. Features advanced automation and precision control systems.",
+      "imageUrl": "https://picsum.photos/400/300?random=4",
+      "specs": {
+        "Power": "45kW",
+        "Weight": "2000kg",
+        "Dimensions": "5m x 3m x 2m",
+        "Warranty": "2 years",
+        "Certification": "ISO 9001"
+      },
+      "features": [
+        "Advanced automation controls",
+        "High precision machining",
+        "Energy efficient operation",
+        "Easy maintenance access"
+      ],
+      "slug": "laser-cutting-system-4",
+      "relatedMachineId": null
+    },
+    {
+      "id": 5,
+      "name": "Robotic Welding Station",
+      "category": "machine",
+      "price": 125000.00,
+      "description": "High-performance Robotic welding station designed for industrial manufacturing applications. Features advanced automation and precision control systems.",
+      "imageUrl": "https://picsum.photos/400/300?random=5",
+      "specs": {
+        "Power": "35kW",
+        "Weight": "2500kg",
+        "Dimensions": "4m x 4m x 3m",
+        "Warranty": "2 years",
+        "Certification": "ISO 9001"
+      },
+      "features": [
+        "Advanced automation controls",
+        "High precision machining",
+        "Energy efficient operation",
+        "Easy maintenance access"
+      ],
+      "slug": "robotic-welding-station-5",
+      "relatedMachineId": null
+    },
+    {
+      "id": 51,
+      "name": "Motor Bearing",
+      "category": "spare",
+      "price": 48.50,
+      "description": "Premium quality Motor bearing compatible with multiple machine models. Manufactured to exact specifications.",
+      "imageUrl": "https://picsum.photos/300/200?random=51",
+      "specs": {
+        "Material": "Steel",
+        "Size": "45mm",
+        "Weight": "120g",
+        "Warranty": "1 year",
+        "Compatibility": "Multiple models"
+      },
+      "features": [
+        "Premium materials",
+        "Precise manufacturing",
+        "Easy installation",
+        "Long service life"
+      ],
+      "slug": "motor-bearing-51",
+      "relatedMachineId": 1
+    },
+    {
+      "id": 52,
+      "name": "Hydraulic Seal",
+      "category": "spare",
+      "price": 13.75,
+      "description": "Premium quality Hydraulic seal compatible with multiple machine models. Manufactured to exact specifications.",
+      "imageUrl": "https://picsum.photos/300/200?random=52",
+      "specs": {
+        "Material": "Rubber",
+        "Size": "25mm",
+        "Weight": "15g",
+        "Warranty": "1 year",
+        "Compatibility": "Multiple models"
+      },
+      "features": [
+        "Premium materials",
+        "Precise manufacturing",
+        "Easy installation",
+        "Long service life"
+      ],
+      "slug": "hydraulic-seal-52",
+      "relatedMachineId": 2
+    },
+    {
+      "id": 53,
+      "name": "Cutting Tool Insert",
+      "category": "spare",
+      "price": 32.25,
+      "description": "Premium quality Cutting tool insert compatible with multiple machine models. Manufactured to exact specifications.",
+      "imageUrl": "https://picsum.photos/300/200?random=53",
+      "specs": {
+        "Material": "Carbide",
+        "Size": "12mm",
+        "Weight": "8g",
+        "Warranty": "1 year",
+        "Compatibility": "Multiple models"
+      },
+      "features": [
+        "Premium materials",
+        "Precise manufacturing",
+        "Easy installation",
+        "Long service life"
+      ],
+      "slug": "cutting-tool-insert-53",
+      "relatedMachineId": 3
+    }
+  ],
+  "metadata": {
+    "totalProducts": 500,
+    "totalMachines": 50,
+    "totalSpareParts": 450,
+    "lastUpdated": "2024-01-01T00:00:00Z",
+    "version": "1.0"
+  }
+}

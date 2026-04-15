@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | NoirByte</title>
+    <meta name="description" content="The page you're looking for doesn't exist. Let's get you back on track.">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+        }
+        .error-code {
+            font-size: clamp(8rem, 20vw, 15rem);
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+            margin-bottom: 1rem;
+            animation: glow 3s ease-in-out infinite;
+            position: relative;
+        }
+        .error-code::after {
+            content: '404';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: blur(40px);
+            opacity: 0.5;
+            z-index: -1;
+        }
+        .error-title {
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+        .error-desc {
+            font-size: 1.125rem;
+            color: rgba(255, 255, 255, 0.6);
+            max-width: 500px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.7;
+        }
+        .error-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .error-decoration {
+            position: absolute;
+            opacity: 0.03;
+            font-size: 25rem;
+            font-weight: 900;
+            color: var(--primary-light);
+            pointer-events: none;
+            user-select: none;
+        }
+        .error-decoration.top { top: 5%; left: 10%; }
+        .error-decoration.bottom { bottom: 5%; right: 10%; }
+    </style>
+</head>
+<body>
+    <!-- Code Rain Background -->
+    <canvas id="codeRain"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="../images/Logo Full Version RAW.png" alt="NoirByte Logo" class="logo-image">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home">Home</a></li>
+                <li><a href="about.html" data-i18n="about">About</a></li>
+                <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                <li><a href="blog.html" data-i18n="blog">Blog</a></li>
+                <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="langBtn">
+                    <i class="fas fa-globe"></i> <span>EN</span>
+                </button>
+                <div class="lang-dropdown" id="langDropdown">
+                    <button class="lang-option active" data-lang="en">English</button>
+                    <button class="lang-option" data-lang="ar">العربية</button>
+                    <button class="lang-option" data-lang="tr">Türkçe</button>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 404 Content -->
+    <section class="error-page">
+        <span class="error-decoration top">{</span>
+        <span class="error-decoration bottom">}</span>
+        <div class="container">
+            <div class="error-code">404</div>
+            <h1 class="error-title" data-i18n="err404_title">Lost in the Shadows</h1>
+            <p class="error-desc" data-i18n="err404_desc">
+                The page you're looking for doesn't exist or has been moved. 
+                Don't worry — let's guide you back to the light.
+            </p>
+            <div class="error-buttons">
+                <a href="index.html" class="btn-primary" data-i18n="err404_home">
+                    <i class="fas fa-home" style="margin-right: 0.5rem;"></i>Back to Home
+                </a>
+                <a href="contact.html" class="btn-outline" data-i18n="err404_contact">
+                    <i class="fas fa-envelope" style="margin-right: 0.5rem;"></i>Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

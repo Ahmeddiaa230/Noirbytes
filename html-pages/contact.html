@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - NoirByte</title>
+    <meta name="description" content="Get in touch with NoirByte. We'd love to hear from you and collaborate on your next extraordinary project.">
+    <meta property="og:title" content="NoirByte - Code in Shadows, Brilliance in Light">
+    <meta property="og:description" content="We craft sleek, powerful, and visually striking websites that reflect your brand identity.">
+    <meta property="og:image" content="../images/Logo Full Version RAW.png">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <img src="../images/Logo RAW.png" alt="Loading..." class="preloader-logo">
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas id="codeRain"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="../images/Logo Full Version RAW.png" alt="NoirByte Logo" class="logo-image">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home">Home</a></li>
+                <li><a href="about.html" data-i18n="about">About</a></li>
+                <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                <li><a href="blog.html" data-i18n="blog">Blog</a></li>
+                <li><a href="contact.html" class="active" data-i18n="contact">Contact</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="langBtn">
+                    <i class="fas fa-globe"></i> <span>EN</span>
+                </button>
+                <div class="lang-dropdown" id="langDropdown">
+                    <button class="lang-option active" data-lang="en">English</button>
+                    <button class="lang-option" data-lang="ar">العربية</button>
+                    <button class="lang-option" data-lang="tr">Türkçe</button>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="container">
+            <h1 class="hero-title" data-i18n="pg_contact_title">Let's <span class="gradient-text">Connect</span></h1>
+            <p class="hero-description" data-i18n="pg_contact_desc">
+                Have a project in mind? We'd love to hear from you. 
+                Let's create something extraordinary together.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section">
+        <div class="container">
+            <div class="two-col-grid">
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="section-title" style="text-align: start;" data-i18n="pg_contact_getintouch">Get in Touch</h2>
+                    <p class="text-medium" data-i18n="pg_contact_info">
+                        Whether you have a question, a project idea, or just want to say hello, 
+                        we're here to listen.
+                    </p>
+
+                    <!-- Contact Details -->
+                    <div style="display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2rem;">
+                        <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                            <div style="width: 48px; height: 48px; background: rgba(0, 114, 255, 0.1); border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-envelope" style="font-size: 1.5rem; color: #00CFFF;"></i>
+                            </div>
+                            <div>
+                                <div style="color: rgba(255, 255, 255, 0.6); font-size: 0.875rem; margin-bottom: 0.25rem;" data-i18n="pg_contact_lbl_email">Email</div>
+                                <a href="mailto:hello@noirbyte.com" style="color: #fff; text-decoration: none; font-weight: 600;">hello@noirbyte.com</a>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                            <div style="width: 48px; height: 48px; background: rgba(0, 114, 255, 0.1); border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-phone-alt" style="font-size: 1.5rem; color: #00CFFF;"></i>
+                            </div>
+                            <div>
+                                <div style="color: rgba(255, 255, 255, 0.6); font-size: 0.875rem; margin-bottom: 0.25rem;" data-i18n="pg_contact_lbl_phone">Phone</div>
+                                <a href="tel:+15551234567" style="color: #fff; text-decoration: none; font-weight: 600;">+1 (555) 123-4567</a>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: flex-start; gap: 1rem;">
+                            <div style="width: 48px; height: 48px; background: rgba(0, 114, 255, 0.1); border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-map-marker-alt" style="font-size: 1.5rem; color: #00CFFF;"></i>
+                            </div>
+                            <div>
+                                <div style="color: rgba(255, 255, 255, 0.6); font-size: 0.875rem; margin-bottom: 0.25rem;" data-i18n="pg_contact_lbl_loc">Location</div>
+                                <div style="color: #fff; font-weight: 600;" data-i18n="pg_contact_val_loc">Remote / Global</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 1rem;" data-i18n="pg_contact_follow">Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/Ahmeddiaa230" target="_blank" class="social-link" aria-label="GitHub Profile"><i class="fab fa-github" style="font-size: 1.25rem;"></i></a>
+                            <a href="https://www.linkedin.com/in/ahmed-diaaeldeen/" target="_blank" class="social-link" aria-label="LinkedIn Profile"><i class="fab fa-linkedin" style="font-size: 1.25rem;"></i></a>
+                            <a href="https://x.com/rabaoay?s=21&t=RsejTfMtkwZaqLsnPBqTOQ" target="_blank" class="social-link" aria-label="X Profile"><i class="fa-brands fa-x-twitter" style="font-size: 1.25rem;"></i></a>
+                            <a href="mailto:ahmeddiaa230@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope" style="font-size: 1.25rem;"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass-card">
+                    <h2 class="card-title" style="margin-bottom: 1.5rem;" data-i18n="pg_contact_send">Send us a Message</h2>
+                    <form id="customContactForm">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.5rem;">
+                            <div class="form-group">
+                                <label class="form-label" data-i18n="pg_contact_name">Your Name</label>
+                                <input type="text" name="name" class="form-input" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" data-i18n="pg_contact_email">Your Email</label>
+                                <input type="email" name="email" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="pg_contact_subject">Subject</label>
+                            <input type="text" name="subject" class="form-input" placeholder="Project Inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="pg_contact_message">Message</label>
+                            <textarea name="message" class="form-textarea" placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;" data-i18n="pg_contact_submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container" style="max-width: 800px;">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="faq_title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 data-i18n="faq_q1">How long does it take to build a website?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p data-i18n="faq_a1">The timeline varies depending on the complexity of the project. A standard corporate website usually takes 2-4 weeks, while complex E-commerce solutions can take 6-10 weeks.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 data-i18n="faq_q2">What is your pricing structure?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p data-i18n="faq_a2">Every project is unique. We provide customized quotes after a free consultation where we determine your exact needs and scope. We ensure our solutions offer maximum ROI.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 data-i18n="faq_q3">Do you provide ongoing maintenance?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p data-i18n="faq_a3">Yes! We offer monthly maintenance packages which include security updates, content changes, performance monitoring, and regular backups.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3 data-i18n="faq_q4">Do you design logos and branding?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p data-i18n="faq_a4">Yes, we provide full digital branding services including logo design, color palette selection, and brand guidelines to ensure your identity shines online.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Hours -->
+    <section class="section" style="background: rgba(18, 18, 18, 0.5);">
+        <div class="container" style="max-width: 800px;">
+            <div class="glass-card text-center" style="padding: 3rem;">
+                <h2 class="card-title" style="font-size: 2rem; margin-bottom: 1rem;" data-i18n="pg_contact_hours_t">Working Hours</h2>
+                <p class="card-text" style="margin-bottom: 1.5rem;" data-i18n="pg_contact_hours_1">
+                    We're available Monday through Friday, 9:00 AM - 6:00 PM (EST)
+                </p>
+                <div style="color: rgba(255, 255, 255, 0.6);">
+                    <p style="margin-bottom: 0.5rem;" data-i18n="pg_contact_hours_2">Response time: Usually within 24 hours</p>
+                    <p data-i18n="pg_contact_hours_3">For urgent inquiries, please call or email directly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img loading="lazy" src="../images/Logo Full Version RAW.png" alt="NoirByte" class="footer-logo">
+                    <p class="footer-description" data-i18n="footerDesc">
+                        Code in shadows, brilliance in light. We craft sleek, powerful, and visually striking websites.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://github.com/Ahmeddiaa230" target="_blank" class="social-link" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/ahmed-diaaeldeen/" target="_blank" class="social-link" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/rabaoay?s=21&t=RsejTfMtkwZaqLsnPBqTOQ" target="_blank" class="social-link" aria-label="X Profile"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="mailto:ahmeddiaa230@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 data-i18n="footerNav">Navigation</h4>
+                        <ul>
+                            <li><a href="index.html" data-i18n="home">Home</a></li>
+                            <li><a href="about.html" data-i18n="about">About</a></li>
+                            <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                            <li><a href="blog.html" data-i18n="blog">Blog</a></li>
+                            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 data-i18n="footerQuick">Quick Links</h4>
+                        <ul>
+                            <li><a href="experience.html" data-i18n="footerExp">Experience</a></li>
+                            <li><a href="education.html" data-i18n="footerEdu">Education</a></li>
+                            <li class="dropdown-container">
+                                <a href="#" class="dropdown-trigger" data-i18n="footerResume">Resume <i class="fas fa-chevron-down"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-en.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Resume - En</a></li>
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-ar.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Resume - Ar</a></li>
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-tr.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Resume - Tr</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">© 2024 NoirByte. Founded by Ahmed Diaa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+        </svg>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/905523719166" target="_blank" class="whatsapp-float" aria-label="Contact us on WhatsApp">
+        <svg viewBox="0 0 32 32" fill="currentColor">
+            <path d="M16 0C7.163 0 0 7.163 0 16c0 2.825.738 5.488 2.037 7.813L0 32l8.375-2.213C10.7 31.262 13.288 32 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333c-2.488 0-4.837-.675-6.837-1.85l-.488-.288-5.05 1.325 1.35-4.9-.313-.5C3.35 20.85 2.667 18.488 2.667 16 2.667 8.65 8.65 2.667 16 2.667S29.333 8.65 29.333 16 23.35 29.333 16 29.333zm7.338-9.987c-.4-.2-2.363-1.163-2.738-1.3-.363-.137-.625-.2-.888.2-.262.4-1.025 1.3-1.25 1.563-.225.262-.45.3-.85.1-.4-.2-1.687-.625-3.213-2-.188-.175-1.825-1.65-2.088-2.25-.237-.563-.025-.875.175-1.15.175-.263.4-.688.6-1.025.2-.35.263-.588.4-.975.138-.4.063-.75-.025-1.05-.1-.3-.9-2.163-1.225-2.963-.325-.775-.65-.675-.9-.688H9.6c-.25 0-.65.1-1 .5-.35.4-1.338 1.3-1.338 3.175s1.375 3.675 1.563 3.937c.2.263 2.725 4.163 6.6 5.838.925.4 1.65.638 2.213.812.925.3 1.775.263 2.45.163.75-.113 2.363-.975 2.688-1.913.325-.95.325-1.75.225-1.913-.1-.15-.35-.25-.75-.45z"/>
+        </svg>
+    </a>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
+

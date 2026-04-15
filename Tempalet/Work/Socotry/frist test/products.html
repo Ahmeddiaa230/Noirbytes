@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Industrial Machines & Spare Parts | Socotry</title>
+    <meta name="description" content="Browse our extensive catalog of 500+ industrial machines and spare parts. Quality equipment for manufacturing and production.">
+    <meta property="og:title" content="Products - Industrial Machines & Spare Parts | Socotry">
+    <meta property="og:description" content="Browse our extensive catalog of 500+ industrial machines and spare parts. Quality equipment for manufacturing and production.">
+    <meta property="og:image" content="assets/img/logo.png">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="assets/img/logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/img/Socotry-logo.jpg" alt="Socotry" class="logo-img">
+                </div>
+                <nav class="nav" role="navigation" aria-label="Main navigation">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="products.html" class="nav-link active" aria-current="page">Products</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="cart-toggle" aria-label="Shopping cart" id="cartToggle">
+                        <i class="fa-solid fa-cart-shopping cart-icon"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" id="mobileMenuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Page Header -->
+        <section class="page-header" role="banner">
+            <div class="container">
+                <h1>Our Products</h1>
+                <p>Explore our extensive catalog of industrial machines and spare parts</p>
+            </div>
+        </section>
+
+        <!-- Product Filters - Fixed Top Bar -->
+        <section class="product-filters-bar">
+            <div class="container">
+                <div class="filters-top-container">
+                    <div class="filter-bar-header">
+                        <h2><i class="fa-solid fa-filter"></i> Filters</h2>
+                        <button class="btn-reset" id="resetFilters">
+                            <i class="fa-solid fa-rotate-right"></i> Reset All
+                        </button>
+                    </div>
+
+                    <div class="filters-horizontal">
+                        <!-- Category Filter -->
+                        <div class="filter-control">
+                            <label for="categoryFilter" class="filter-label">
+                                <i class="fa-solid fa-layer-group"></i> Category
+                            </label>
+                            <select id="categoryFilter" class="control-select" aria-label="Filter by category">
+                                <option value="all">All Products (500)</option>
+                                <option value="machine">Machines (50)</option>
+                                <option value="spare">Spare Parts (450)</option>
+                            </select>
+                        </div>
+
+                        <!-- Sort -->
+                        <div class="filter-control">
+                            <label for="sortSelect" class="filter-label">
+                                <i class="fa-solid fa-arrow-down-wide-short"></i> Sort By
+                            </label>
+                            <select id="sortSelect" class="control-select" aria-label="Sort products">
+                                <option value="name-asc">Name (A-Z)</option>
+                                <option value="name-desc">Name (Z-A)</option>
+                                <option value="price-asc">Price (Low to High)</option>
+                                <option value="price-desc">Price (High to Low)</option>
+                            </select>
+                        </div>
+
+                        <!-- Search -->
+                        <div class="filter-control filter-control-search">
+                            <label for="searchInput" class="filter-label">
+                                <i class="fa-solid fa-magnifying-glass"></i> Search
+                            </label>
+                            <input type="text" id="searchInput" class="control-input" placeholder="Search products..." aria-label="Search products">
+                        </div>
+
+                        <!-- Items per page -->
+                        <div class="filter-control">
+                            <label for="itemsPerPage" class="filter-label">
+                                <i class="fa-solid fa-table-cells"></i> Per Page
+                            </label>
+                            <select id="itemsPerPage" class="control-select" aria-label="Items per page">
+                                <option value="10">10</option>
+                                <option value="20">20</option>
+                                <option value="50">50</option>
+                                <option value="100">100</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Results and Active Filters -->
+                    <div class="filter-bar-footer">
+                        <div class="results-info" id="resultsInfo">
+                            <i class="fa-solid fa-box"></i> Showing <strong id="resultsCount">0</strong> products
+                        </div>
+                        <div class="active-filters" id="activeFilters">
+                            <!-- Active filter tags will appear here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Content -->
+        <section class="products-content">
+            <div class="container">
+                <!-- Loading indicator -->
+                <div class="loading" id="productsLoading" style="display: none;">
+                    <div class="loading-spinner"></div>
+                    <p>Loading products...</p>
+                </div>
+
+                <!-- Products grid -->
+                <div class="products-grid" id="productsGrid" role="region" aria-label="Product listings">
+                    <!-- Products will be populated by JavaScript -->
+                </div>
+
+                <!-- No products message -->
+                <div class="no-products" id="noProducts" style="display: none;">
+                    <p>No products found matching your criteria.</p>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination" id="pagination" role="navigation" aria-label="Product pagination">
+                    <button class="pagination-btn" id="prevBtn" disabled aria-label="Previous page">
+                        <i class="fa-solid fa-chevron-left"></i> Previous
+                    </button>
+                    <div class="pagination-info">
+                        <span id="paginationInfo">Page 1 of 1</span>
+                    </div>
+                    <button class="pagination-btn" id="nextBtn" disabled aria-label="Next page">
+                        Next <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Socotry</h3>
+                    <p>Your trusted partner in industrial manufacturing solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fa-solid fa-envelope"></i> sales@techcorp.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Industrial District, Tech City</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Socotry. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal" role="dialog" aria-labelledby="cartModalTitle" aria-hidden="true">
+        <div class="cart-modal-content">
+            <div class="cart-modal-header">
+                <h2 id="cartModalTitle">Shopping Cart</h2>
+                <button class="cart-close" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-modal-body" id="cartModalBody">
+                <!-- Cart items will be populated by JavaScript -->
+            </div>
+            <div class="cart-modal-footer">
+                <div class="cart-total" id="cartTotal">Total: $0.00</div>
+                <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="alert" aria-live="polite" aria-atomic="true">
+        <span id="toastMessage"></span>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
