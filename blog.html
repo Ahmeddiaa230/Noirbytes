@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - NoirByte</title>
+    <meta name="description" content="Read the latest articles about web development, CSS tips, JavaScript tricks, and design best practices from NoirByte.">
+    <meta property="og:title" content="NoirByte Blog - Web Development Insights">
+    <meta property="og:description" content="Tips, tricks, and insights from our journey in web development.">
+    <meta property="og:image" content="../images/Logo Full Version RAW.png">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <img src="../images/Logo RAW.png" alt="Loading..." class="preloader-logo">
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <canvas id="codeRain"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <img src="../images/Logo Full Version RAW.png" alt="NoirByte Logo" class="logo-image">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="home">Home</a></li>
+                <li><a href="about.html" data-i18n="about">About</a></li>
+                <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                <li><a href="blog.html" class="active" data-i18n="blog">Blog</a></li>
+                <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" id="langBtn">
+                    <i class="fas fa-globe"></i> <span>EN</span>
+                </button>
+                <div class="lang-dropdown" id="langDropdown">
+                    <button class="lang-option active" data-lang="en">English</button>
+                    <button class="lang-option" data-lang="ar">العربية</button>
+                    <button class="lang-option" data-lang="tr">Türkçe</button>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="container">
+            <h1 class="hero-title" data-i18n="pg_blog_title">Our <span class="gradient-text">Blog</span></h1>
+            <p class="hero-description" data-i18n="pg_blog_desc">
+                Tips, tricks, and insights from our journey in web development. Stay updated with the latest trends.
+            </p>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="blog-grid">
+
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div style="aspect-ratio: 16/9; background: linear-gradient(135deg, rgba(0, 114, 255, 0.3), rgba(0, 207, 255, 0.1)); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-code" style="font-size: 4rem; color: var(--primary-light); opacity: 0.5;"></i>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-card-tag">CSS</span>
+                            <span><i class="far fa-calendar"></i> Mar 15, 2024</span>
+                            <span><i class="far fa-clock"></i> <span data-i18n="pg_blog_mr5">5 min read</span></span>
+                        </div>
+                        <h3 data-i18n="pg_blog_1_t">10 CSS Tricks Every Developer Should Know in 2024</h3>
+                        <p data-i18n="pg_blog_1_d">
+                            From modern layout techniques to stunning visual effects, these CSS tricks will level up your frontend game. Learn about container queries, cascade layers, and more.
+                        </p>
+                        <button class="btn-outline" style="width:100%; justify-content:center; margin-top:1rem;" onclick="openBlogModal(this)" data-title="Understanding the Modern Web Stack in 2024" data-full="<div class='lang-en'><p>This is a detailed expansion of the article demonstrating the blog reading experience. In a real environment, this content would be fetched from a CMS or database.</p><br><p>We explore deep concepts, code examples, and provide actionable insights for developers aiming to improve their craft. Staying updated with the latest trends is essential for continuous professional growth.</p><br><h4>Key Takeaways:</h4><ul><li>Understanding core principles</li><li>Implementing best practices</li><li>Optimizing for performance and scale</li></ul><br><p>Thank you for reading the NoirByte technical blog.</p></div><div class='lang-ar' style='display:none;'><p>هذا توسع تفصيلي للمقال يوضح تجربة القراءة في المدونة. في بيئة حقيقية، سيتم جلب هذا المحتوى من قاعدة بيانات أو نظام إدارة محتوى.</p><br><p>نحن نستكشف مفاهيم عميقة، وأمثلة برمجية، ونقدم رؤى قابلة للتنفيذ للمطورين الذين يهدفون إلى تحسين مهاراتهم. البقاء على اطلاع بأحدث الاتجاهات هو أمر أساسي للنمو المهني المستمر.</p><br><h4>أهم النقاط المستفادة:</h4><ul><li>فهم المبادئ الأساسية</li><li>تطبيق أفضل الممارسات البرمجية</li><li>التحسين من أجل الأداء وقابلية التوسع</li></ul><br><p>شكراً لقراءتك مدونة نويار بايتس التقنية.</p></div><div class='lang-tr' style='display:none;'><p>Bu, blog okuma deneyimini gösteren makalenin ayrıntılı bir genişletmesidir. Gerçek bir ortamda bu içerik bir veritabanından veya CMS'den getirilecektir.</p><br><p>Derin kavramları, kod örneklerini araştırıyor ve yeteneklerini geliştirmeyi amaçlayan geliştiriciler için eyleme geçirilebilir içgörüler sunuyoruz. En son trendleri takip etmek, sürekli mesleki gelişim için gereklidir.</p><br><h4>Önemli Çıkarımlar:</h4><ul><li>Temel ilkeleri anlamak</li><li>En iyi uygulamaları hayata geçirmek</li><li>Performans ve ölçek için optimizasyon</li></ul><br><p>NoirByte teknik blogunu okuduğunuz için teşekkür ederiz.</p></div>">Read Article <i class="fas fa-book-open" style="margin-left:0.5rem"></i></button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div style="aspect-ratio: 16/9; background: linear-gradient(135deg, rgba(138, 43, 226, 0.3), rgba(0, 114, 255, 0.1)); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-paint-brush" style="font-size: 4rem; color: #8a2be2; opacity: 0.5;"></i>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-card-tag">Design</span>
+                            <span><i class="far fa-calendar"></i> Feb 28, 2024</span>
+                            <span><i class="far fa-clock"></i> <span data-i18n="pg_blog_mr7">7 min read</span></span>
+                        </div>
+                        <h3 data-i18n="pg_blog_2_t">The Art of Dark Mode: Designing for the Shadows</h3>
+                        <p data-i18n="pg_blog_2_d">
+                            Dark mode isn't just about inverting colors. Learn the science behind effective dark themes, contrast ratios, and how to create stunning dark UI that reduces eye strain.
+                        </p>
+                        <button class="btn-outline" style="width:100%; justify-content:center; margin-top:1rem;" onclick="openBlogModal(this)" data-title="The Art of Dark Mode: Designing for the Shadows" data-full="<div class='lang-en'><p>This is a detailed expansion of the article demonstrating the blog reading experience. In a real environment, this content would be fetched from a CMS or database.</p><br><p>We explore deep concepts, code examples, and provide actionable insights for developers aiming to improve their craft. Staying updated with the latest trends is essential for continuous professional growth.</p><br><h4>Key Takeaways:</h4><ul><li>Understanding core principles</li><li>Implementing best practices</li><li>Optimizing for performance and scale</li></ul><br><p>Thank you for reading the NoirByte technical blog.</p></div><div class='lang-ar' style='display:none;'><p>هذا توسع تفصيلي للمقال يوضح تجربة القراءة في المدونة. في بيئة حقيقية، سيتم جلب هذا المحتوى من قاعدة بيانات أو نظام إدارة محتوى.</p><br><p>نحن نستكشف مفاهيم عميقة، وأمثلة برمجية، ونقدم رؤى قابلة للتنفيذ للمطورين الذين يهدفون إلى تحسين مهاراتهم. البقاء على اطلاع بأحدث الاتجاهات هو أمر أساسي للنمو المهني المستمر.</p><br><h4>أهم النقاط المستفادة:</h4><ul><li>فهم المبادئ الأساسية</li><li>تطبيق أفضل الممارسات البرمجية</li><li>التحسين من أجل الأداء وقابلية التوسع</li></ul><br><p>شكراً لقراءتك مدونة نويار بايتس التقنية.</p></div><div class='lang-tr' style='display:none;'><p>Bu, blog okuma deneyimini gösteren makalenin ayrıntılı bir genişletmesidir. Gerçek bir ortamda bu içerik bir veritabanından veya CMS'den getirilecektir.</p><br><p>Derin kavramları, kod örneklerini araştırıyor ve yeteneklerini geliştirmeyi amaçlayan geliştiriciler için eyleme geçirilebilir içgörüler sunuyoruz. En son trendleri takip etmek, sürekli mesleki gelişim için gereklidir.</p><br><h4>Önemli Çıkarımlar:</h4><ul><li>Temel ilkeleri anlamak</li><li>En iyi uygulamaları hayata geçirmek</li><li>Performans ve ölçek için optimizasyon</li></ul><br><p>NoirByte teknik blogunu okuduğunuz için teşekkür ederiz.</p></div>">Read Article <i class="fas fa-book-open" style="margin-left:0.5rem"></i></button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div style="aspect-ratio: 16/9; background: linear-gradient(135deg, rgba(255, 165, 0, 0.3), rgba(255, 69, 0, 0.1)); display: flex; align-items: center; justify-content: center;">
+                        <i class="fab fa-js" style="font-size: 4rem; color: #f7df1e; opacity: 0.5;"></i>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-card-tag">JavaScript</span>
+                            <span><i class="far fa-calendar"></i> Feb 10, 2024</span>
+                            <span><i class="far fa-clock"></i> <span data-i18n="pg_blog_mr6">6 min read</span></span>
+                        </div>
+                        <h3 data-i18n="pg_blog_3_t">JavaScript Performance: From Good to Blazing Fast</h3>
+                        <p data-i18n="pg_blog_3_d">
+                            Optimize your JavaScript code for maximum performance. We cover requestAnimationFrame, Web Workers, lazy loading, and the art of writing efficient DOM manipulations.
+                        </p>
+                        <button class="btn-outline" style="width:100%; justify-content:center; margin-top:1rem;" onclick="openBlogModal(this)" data-title="JavaScript Performance: From Good to Blazing Fast" data-full="<div class='lang-en'><p>This is a detailed expansion of the article demonstrating the blog reading experience. In a real environment, this content would be fetched from a CMS or database.</p><br><p>We explore deep concepts, code examples, and provide actionable insights for developers aiming to improve their craft. Staying updated with the latest trends is essential for continuous professional growth.</p><br><h4>Key Takeaways:</h4><ul><li>Understanding core principles</li><li>Implementing best practices</li><li>Optimizing for performance and scale</li></ul><br><p>Thank you for reading the NoirByte technical blog.</p></div><div class='lang-ar' style='display:none;'><p>هذا توسع تفصيلي للمقال يوضح تجربة القراءة في المدونة. في بيئة حقيقية، سيتم جلب هذا المحتوى من قاعدة بيانات أو نظام إدارة محتوى.</p><br><p>نحن نستكشف مفاهيم عميقة، وأمثلة برمجية، ونقدم رؤى قابلة للتنفيذ للمطورين الذين يهدفون إلى تحسين مهاراتهم. البقاء على اطلاع بأحدث الاتجاهات هو أمر أساسي للنمو المهني المستمر.</p><br><h4>أهم النقاط المستفادة:</h4><ul><li>فهم المبادئ الأساسية</li><li>تطبيق أفضل الممارسات البرمجية</li><li>التحسين من أجل الأداء وقابلية التوسع</li></ul><br><p>شكراً لقراءتك مدونة نويار بايتس التقنية.</p></div><div class='lang-tr' style='display:none;'><p>Bu, blog okuma deneyimini gösteren makalenin ayrıntılı bir genişletmesidir. Gerçek bir ortamda bu içerik bir veritabanından veya CMS'den getirilecektir.</p><br><p>Derin kavramları, kod örneklerini araştırıyor ve yeteneklerini geliştirmeyi amaçlayan geliştiriciler için eyleme geçirilebilir içgörüler sunuyoruz. En son trendleri takip etmek, sürekli mesleki gelişim için gereklidir.</p><br><h4>Önemli Çıkarımlar:</h4><ul><li>Temel ilkeleri anlamak</li><li>En iyi uygulamaları hayata geçirmek</li><li>Performans ve ölçek için optimizasyon</li></ul><br><p>NoirByte teknik blogunu okuduğunuz için teşekkür ederiz.</p></div>">Read Article <i class="fas fa-book-open" style="margin-left:0.5rem"></i></button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card">
+                    <div style="aspect-ratio: 16/9; background: linear-gradient(135deg, rgba(0, 200, 83, 0.3), rgba(0, 150, 136, 0.1)); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-mobile-alt" style="font-size: 4rem; color: #00c853; opacity: 0.5;"></i>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-card-tag">Responsive</span>
+                            <span><i class="far fa-calendar"></i> Jan 22, 2024</span>
+                            <span><i class="far fa-clock"></i> <span data-i18n="pg_blog_mr4">4 min read</span></span>
+                        </div>
+                        <h3 data-i18n="pg_blog_4_t">Responsive Design Beyond Media Queries</h3>
+                        <p data-i18n="pg_blog_4_d">
+                            Modern CSS gives us powerful tools like clamp(), min(), max(), and container queries. Learn how to create truly fluid designs that adapt to any screen size without breakpoints.
+                        </p>
+                        <button class="btn-outline" style="width:100%; justify-content:center; margin-top:1rem;" onclick="openBlogModal(this)" data-title="CSS Grid Mastery: Building Complex Layouts" data-full="<div class='lang-en'><p>This is a detailed expansion of the article demonstrating the blog reading experience. In a real environment, this content would be fetched from a CMS or database.</p><br><p>We explore deep concepts, code examples, and provide actionable insights for developers aiming to improve their craft. Staying updated with the latest trends is essential for continuous professional growth.</p><br><h4>Key Takeaways:</h4><ul><li>Understanding core principles</li><li>Implementing best practices</li><li>Optimizing for performance and scale</li></ul><br><p>Thank you for reading the NoirByte technical blog.</p></div><div class='lang-ar' style='display:none;'><p>هذا توسع تفصيلي للمقال يوضح تجربة القراءة في المدونة. في بيئة حقيقية، سيتم جلب هذا المحتوى من قاعدة بيانات أو نظام إدارة محتوى.</p><br><p>نحن نستكشف مفاهيم عميقة، وأمثلة برمجية، ونقدم رؤى قابلة للتنفيذ للمطورين الذين يهدفون إلى تحسين مهاراتهم. البقاء على اطلاع بأحدث الاتجاهات هو أمر أساسي للنمو المهني المستمر.</p><br><h4>أهم النقاط المستفادة:</h4><ul><li>فهم المبادئ الأساسية</li><li>تطبيق أفضل الممارسات البرمجية</li><li>التحسين من أجل الأداء وقابلية التوسع</li></ul><br><p>شكراً لقراءتك مدونة نويار بايتس التقنية.</p></div><div class='lang-tr' style='display:none;'><p>Bu, blog okuma deneyimini gösteren makalenin ayrıntılı bir genişletmesidir. Gerçek bir ortamda bu içerik bir veritabanından veya CMS'den getirilecektir.</p><br><p>Derin kavramları, kod örneklerini araştırıyor ve yeteneklerini geliştirmeyi amaçlayan geliştiriciler için eyleme geçirilebilir içgörüler sunuyoruz. En son trendleri takip etmek, sürekli mesleki gelişim için gereklidir.</p><br><h4>Önemli Çıkarımlar:</h4><ul><li>Temel ilkeleri anlamak</li><li>En iyi uygulamaları hayata geçirmek</li><li>Performans ve ölçek için optimizasyon</li></ul><br><p>NoirByte teknik blogunu okuduğunuz için teşekkür ederiz.</p></div>">Read Article <i class="fas fa-book-open" style="margin-left:0.5rem"></i></button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card">
+                    <div style="aspect-ratio: 16/9; background: linear-gradient(135deg, rgba(233, 30, 99, 0.3), rgba(156, 39, 176, 0.1)); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-palette" style="font-size: 4rem; color: #e91e63; opacity: 0.5;"></i>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-card-tag">CSS Art</span>
+                            <span><i class="far fa-calendar"></i> Jan 8, 2024</span>
+                            <span><i class="far fa-clock"></i> <span data-i18n="pg_blog_mr8">8 min read</span></span>
+                        </div>
+                        <h3 data-i18n="pg_blog_5_t">Creating Stunning Animations with Pure CSS</h3>
+                        <p data-i18n="pg_blog_5_d">
+                            No JavaScript needed! Explore advanced CSS animation techniques including @keyframes, custom properties, and scroll-driven animations that bring your designs to life.
+                        </p>
+                        <button class="btn-outline" style="width:100%; justify-content:center; margin-top:1rem;" onclick="openBlogModal(this)" data-title="The Future of UI: Trends to Watch" data-full="<div class='lang-en'><p>This is a detailed expansion of the article demonstrating the blog reading experience. In a real environment, this content would be fetched from a CMS or database.</p><br><p>We explore deep concepts, code examples, and provide actionable insights for developers aiming to improve their craft. Staying updated with the latest trends is essential for continuous professional growth.</p><br><h4>Key Takeaways:</h4><ul><li>Understanding core principles</li><li>Implementing best practices</li><li>Optimizing for performance and scale</li></ul><br><p>Thank you for reading the NoirByte technical blog.</p></div><div class='lang-ar' style='display:none;'><p>هذا توسع تفصيلي للمقال يوضح تجربة القراءة في المدونة. في بيئة حقيقية، سيتم جلب هذا المحتوى من قاعدة بيانات أو نظام إدارة محتوى.</p><br><p>نحن نستكشف مفاهيم عميقة، وأمثلة برمجية، ونقدم رؤى قابلة للتنفيذ للمطورين الذين يهدفون إلى تحسين مهاراتهم. البقاء على اطلاع بأحدث الاتجاهات هو أمر أساسي للنمو المهني المستمر.</p><br><h4>أهم النقاط المستفادة:</h4><ul><li>فهم المبادئ الأساسية</li><li>تطبيق أفضل الممارسات البرمجية</li><li>التحسين من أجل الأداء وقابلية التوسع</li></ul><br><p>شكراً لقراءتك مدونة نويار بايتس التقنية.</p></div><div class='lang-tr' style='display:none;'><p>Bu, blog okuma deneyimini gösteren makalenin ayrıntılı bir genişletmesidir. Gerçek bir ortamda bu içerik bir veritabanından veya CMS'den getirilecektir.</p><br><p>Derin kavramları, kod örneklerini araştırıyor ve yeteneklerini geliştirmeyi amaçlayan geliştiriciler için eyleme geçirilebilir içgörüler sunuyoruz. En son trendleri takip etmek, sürekli mesleki gelişim için gereklidir.</p><br><h4>Önemli Çıkarımlar:</h4><ul><li>Temel ilkeleri anlamak</li><li>En iyi uygulamaları hayata geçirmek</li><li>Performans ve ölçek için optimizasyon</li></ul><br><p>NoirByte teknik blogunu okuduğunuz için teşekkür ederiz.</p></div>">Read Article <i class="fas fa-book-open" style="margin-left:0.5rem"></i></button>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card">
+                    <div style="aspect-ratio: 16/9; background: linear-gradient(135deg, rgba(33, 150, 243, 0.3), rgba(3, 169, 244, 0.1)); display: flex; align-items: center; justify-content: center;">
+                        <i class="fas fa-search" style="font-size: 4rem; color: #2196f3; opacity: 0.5;"></i>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-card-tag">SEO</span>
+                            <span><i class="far fa-calendar"></i> Dec 20, 2023</span>
+                            <span><i class="far fa-clock"></i> <span data-i18n="pg_blog_mr5">5 min read</span></span>
+                        </div>
+                        <h3 data-i18n="pg_blog_6_t">SEO Essentials for Frontend Developers</h3>
+                        <p data-i18n="pg_blog_6_d">
+                            Meta tags, structured data, Core Web Vitals, and semantic HTML — everything a frontend developer needs to know to build SEO-friendly websites that rank higher.
+                        </p>
+                        <button class="btn-outline" style="width:100%; justify-content:center; margin-top:1rem;" onclick="openBlogModal(this)" data-title="Securing Your Web Applications" data-full="<div class='lang-en'><p>This is a detailed expansion of the article demonstrating the blog reading experience. In a real environment, this content would be fetched from a CMS or database.</p><br><p>We explore deep concepts, code examples, and provide actionable insights for developers aiming to improve their craft. Staying updated with the latest trends is essential for continuous professional growth.</p><br><h4>Key Takeaways:</h4><ul><li>Understanding core principles</li><li>Implementing best practices</li><li>Optimizing for performance and scale</li></ul><br><p>Thank you for reading the NoirByte technical blog.</p></div><div class='lang-ar' style='display:none;'><p>هذا توسع تفصيلي للمقال يوضح تجربة القراءة في المدونة. في بيئة حقيقية، سيتم جلب هذا المحتوى من قاعدة بيانات أو نظام إدارة محتوى.</p><br><p>نحن نستكشف مفاهيم عميقة، وأمثلة برمجية، ونقدم رؤى قابلة للتنفيذ للمطورين الذين يهدفون إلى تحسين مهاراتهم. البقاء على اطلاع بأحدث الاتجاهات هو أمر أساسي للنمو المهني المستمر.</p><br><h4>أهم النقاط المستفادة:</h4><ul><li>فهم المبادئ الأساسية</li><li>تطبيق أفضل الممارسات البرمجية</li><li>التحسين من أجل الأداء وقابلية التوسع</li></ul><br><p>شكراً لقراءتك مدونة نويار بايتس التقنية.</p></div><div class='lang-tr' style='display:none;'><p>Bu, blog okuma deneyimini gösteren makalenin ayrıntılı bir genişletmesidir. Gerçek bir ortamda bu içerik bir veritabanından veya CMS'den getirilecektir.</p><br><p>Derin kavramları, kod örneklerini araştırıyor ve yeteneklerini geliştirmeyi amaçlayan geliştiriciler için eyleme geçirilebilir içgörüler sunuyoruz. En son trendleri takip etmek, sürekli mesleki gelişim için gereklidir.</p><br><h4>Önemli Çıkarımlar:</h4><ul><li>Temel ilkeleri anlamak</li><li>En iyi uygulamaları hayata geçirmek</li><li>Performans ve ölçek için optimizasyon</li></ul><br><p>NoirByte teknik blogunu okuduğunuz için teşekkür ederiz.</p></div>">Read Article <i class="fas fa-book-open" style="margin-left:0.5rem"></i></button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img loading="lazy" src="../images/Logo Full Version RAW.png" alt="NoirByte" class="footer-logo">
+                    <p class="footer-description" data-i18n="footerDesc">Code in shadows, brilliance in light. We craft sleek, powerful, and visually striking websites.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/Ahmeddiaa230" target="_blank" class="social-link" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/ahmed-diaaeldeen/" target="_blank" class="social-link" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/rabaoay?s=21&t=RsejTfMtkwZaqLsnPBqTOQ" target="_blank" class="social-link" aria-label="X Profile"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="mailto:ahmeddiaa230@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 data-i18n="footerNav">Navigation</h4>
+                        <ul>
+                            <li><a href="index.html" data-i18n="home">Home</a></li>
+                            <li><a href="about.html" data-i18n="about">About</a></li>
+                            <li><a href="projects.html" data-i18n="projects">Projects</a></li>
+                            <li><a href="blog.html" data-i18n="blog">Blog</a></li>
+                            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 data-i18n="footerQuick">Quick Links</h4>
+                        <ul>
+                            <li><a href="experience.html" data-i18n="footerExp">Experience</a></li>
+                            <li><a href="education.html" data-i18n="footerEdu">Education</a></li>
+                            <li class="dropdown-container">
+                                <a href="#" class="dropdown-trigger" data-i18n="footerResume">Resume <i class="fas fa-chevron-down"></i></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-en.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Resume - En</a></li>
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-ar.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Resume - Ar</a></li>
+                                    <li><a href="../Pdf Fils/ahmed-diaa-cv-tr.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Resume - Tr</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">© 2024 NoirByte. Founded by Ahmed Diaa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    
+    <!-- Blog Modal -->
+    <div id="blogModal" class="project-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(11,11,11,0.9); backdrop-filter: blur(10px); z-index: 100000; justify-content: center; align-items: center; opacity: 0; transition: opacity 0.3s ease;">
+        <div class="modal-content" style="background: var(--dark-card); border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem; width: 95%; max-width: 800px; max-height: 90vh; overflow-y: auto; position: relative; transform: translateY(20px); transition: transform 0.3s ease; box-shadow: 0 20px 50px rgba(0,0,0,0.5); padding: 3rem 2rem;">
+            <button onclick="closeBlogModal()" style="position: absolute; top: 1.5rem; right: 1.5rem; background: rgba(255,255,255,0.1); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 2; transition: all 0.3s;"><i class="fas fa-times"></i></button>
+            <div class="modal-body" style="display: flex; flex-direction: column;">
+                <h2 id="bModalTitle" style="font-size: 2.2rem; margin-bottom: 2rem; color: var(--primary-light);"></h2>
+                <div id="bModalContent" style="color: rgba(255,255,255,0.85); font-size: 1.1rem; line-height: 1.8;"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function openBlogModal(btn) {
+            const modal = document.getElementById('blogModal');
+            const titleEl = document.getElementById('bModalTitle');
+            const contentEl = document.getElementById('bModalContent');
+            
+            // Extract info from the parent article to find the title element html
+            const article = btn.closest('.blog-card');
+            const titleHtml = article.querySelector('h3').innerHTML;
+            
+            titleEl.innerHTML = titleHtml;
+            contentEl.innerHTML = btn.getAttribute('data-full');
+            
+            // Fix language display
+            const currentLang = localStorage.getItem('language') || 'en';
+            contentEl.querySelectorAll('div[class^="lang-"]').forEach(div => {
+                if(div.classList.contains('lang-' + currentLang)) {
+                    div.style.display = 'block';
+                } else {
+                    div.style.display = 'none';
+                }
+            });
+            
+            modal.style.display = 'flex';
+            setTimeout(() => {
+                modal.style.opacity = '1';
+                modal.querySelector('.modal-content').style.transform = 'translateY(0)';
+            }, 10);
+        }
+        
+        function closeBlogModal() {
+            const modal = document.getElementById('blogModal');
+            modal.style.opacity = '0';
+            modal.querySelector('.modal-content').style.transform = 'translateY(20px)';
+            setTimeout(() => {
+                modal.style.display = 'none';
+            }, 300);
+        }
+        
+        // Close on outside click
+        window.addEventListener('click', function(e) {
+            const modal = document.getElementById('blogModal');
+            if (e.target === modal) {
+                closeBlogModal();
+            }
+        });
+    </script>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+        </svg>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/905523719166" target="_blank" class="whatsapp-float" aria-label="Contact us on WhatsApp">
+        <svg viewBox="0 0 32 32" fill="currentColor">
+            <path d="M16 0C7.163 0 0 7.163 0 16c0 2.825.738 5.488 2.037 7.813L0 32l8.375-2.213C10.7 31.262 13.288 32 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333c-2.488 0-4.837-.675-6.837-1.85l-.488-.288-5.05 1.325 1.35-4.9-.313-.5C3.35 20.85 2.667 18.488 2.667 16 2.667 8.65 8.65 2.667 16 2.667S29.333 8.65 29.333 16 23.35 29.333 16 29.333zm7.338-9.987c-.4-.2-2.363-1.163-2.738-1.3-.363-.137-.625-.2-.888.2-.262.4-1.025 1.3-1.25 1.563-.225.262-.45.3-.85.1-.4-.2-1.687-.625-3.213-2-.188-.175-1.825-1.65-2.088-2.25-.237-.563-.025-.875.175-1.15.175-.263.4-.688.6-1.025.2-.35.263-.588.4-.975.138-.4.063-.75-.025-1.05-.1-.3-.9-2.163-1.225-2.963-.325-.775-.65-.675-.9-.688H9.6c-.25 0-.65.1-1 .5-.35.4-1.338 1.3-1.338 3.175s1.375 3.675 1.563 3.937c.2.263 2.725 4.163 6.6 5.838.925.4 1.65.638 2.213.812.925.3 1.775.263 2.45.163.75-.113 2.363-.975 2.688-1.913.325-.95.325-1.75.225-1.913-.1-.15-.35-.25-.75-.45z"/>
+        </svg>
+    </a>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
