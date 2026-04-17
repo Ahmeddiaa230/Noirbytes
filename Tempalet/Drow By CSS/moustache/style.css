@@ -1,0 +1,55 @@
+.shanab {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    left: 70px;
+    color: black;
+    border-radius: 50%;
+    box-shadow: 150px 240px 0 0 currentColor,
+    300px 240px 0 0 currentColor;
+}
+.shanab::before {
+    content: "";
+    position: absolute;
+    width: 210px;
+    height: 120px;
+    border-bottom: 180px solid currentColor;
+    border-radius: 0 0 0 100%;
+    left: 30px;
+    top: 120px;
+    transform: rotate(-40deg);
+    transform-origin:right 210px ;
+    animation: danceLeft 1s ease-in-out infinite;
+}
+.shanab::after {
+    content: "";
+    position: absolute;
+    width: 210px;
+    height: 120px;
+    border-bottom: 180px solid currentColor;
+    border-radius: 0 0 100% 0;
+    left: 390px;
+    top: 120px;
+    transform: rotate(40deg);
+    transform-origin:left 210px ;
+    animation: danceRight 1s ease-in-out infinite;
+}
+
+/* Start Animathion */
+@keyframes danceLeft {
+    0% , 100% {
+        transform: rotate(-50deg);
+    }
+    50% {
+        transform: rotate(-30deg);
+    }
+}
+@keyframes danceRight {
+    0% , 100% {
+        transform: rotate(50deg);
+    }
+    50% {
+        transform: rotate(30deg);
+    }
+}
+/* End Animathion */

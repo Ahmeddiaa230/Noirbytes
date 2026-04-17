@@ -1,0 +1,129 @@
+<!doctype html>
+<html class="js full-height" lang="ar" dir="rtl">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="theme-color" content="">
+        <link rel="canonical" href="{{ canonical_url }}">
+
+        {%- if settings.favicon != blank -%}
+            <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+        {%- endif -%}
+
+        {%- unless settings.type_header_font.system? -%}
+            <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+        {%- endunless -%}
+
+        <title>{{ shop.name }}</title>
+
+        <meta name="description" content="{{ page_description | escape }}">
+
+        {% render 'meta-tags' %}
+
+        {{ content_for_header }}
+
+        {%- liquid
+            assign body_font_bold = settings.type_body_font | font_modify: 'weight', 'bold'
+            assign body_font_italic = settings.type_body_font | font_modify: 'style', 'italic'
+            assign body_font_bold_italic = body_font_bold | font_modify: 'style', 'italic'
+        %}
+
+        {% style %}
+            {{ settings.type_body_font | font_face: font_display: 'swap' }}
+            {{ body_font_bold | font_face: font_display: 'swap' }}
+            {{ body_font_italic | font_face: font_display: 'swap' }}
+            {{ body_font_bold_italic | font_face: font_display: 'swap' }}
+            {{ settings.type_header_font | font_face: font_display: 'swap' }}
+
+            /* RTL-specific styles */
+            html[dir="rtl"] {
+            text-align: right;}
+            html[dir="rtl"] body {
+            direction: rtl;
+            text-align: right;}
+            /* Password page RTL adjustments */
+            .password-main {
+            text-align: right;}
+            .password-main form {
+            direction: rtl;}
+            .password-main input {
+            text-align: right;}
+            .modal__toggle-close {
+            left: 2rem;
+            right: auto;}
+            .list-social {
+            direction: rtl;}            /* Rest of your existing styles */
+            {% for scheme in settings.color_schemes -%}
+            {% assign scheme_classes = scheme_classes | append: ', .color-' | append: scheme.id %}
+            {% if forloop.index == 1 -%}
+                :root,
+            {%- endif %}
+            .color-{{ scheme.id }} {
+                --color-background: {{ scheme.settings.background.red }},{{ scheme.settings.background.green }},{{ scheme.settings.background.blue }};
+                {% if scheme.settings.background_gradient != empty %}
+                --gradient-background: {{ scheme.settings.background_gradient }};
+                {% else %}
+                --gradient-background: {{ scheme.settings.background }};
+                {% endif %}
+                /* Your existing color variables */}            {% endfor %}
+            {{ scheme_classes | prepend: 'body' }} {
+            color: rgba(var(--color-foreground), 0.75);
+            background-color: rgb(var(--color-background));}            /* Font definitions for Arabic */
+            :root {
+            --font-body-family: {{ settings.type_body_font.family }}, {{ settings.type_body_font.fallback_families }};
+            --font-body-style: {{ settings.type_body_font.style }};
+            --font-body-weight: {{ settings.type_body_font.weight }};
+            --font-heading-family: {{ settings.type_header_font.family }}, {{ settings.type_header_font.fallback_families }};
+            --font-heading-style: {{ settings.type_header_font.style }};
+            --font-heading-weight: {{ settings.type_header_font.weight }};
+            /* Your existing variables */}            /* Arabic text size adjustments */
+            @media screen and (min-width: 750px) {
+            body {
+                font-size: calc(var(--font-body-scale) * 1.6rem);}}            /* Your existing CSS variables */
+        {% endstyle %}
+        {%- unless settings.type_body_font.system? -%}
+            <link rel="preload" as="font" href="{{ settings.type_body_font | font_url }}" type="font/woff2" crossorigin>
+        {%- endunless -%}
+        {%- unless settings.type_header_font.system? -%}
+            <link rel="preload" as="font" href="{{ settings.type_header_font | font_url }}" type="font/woff2" crossorigin>
+        {%- endunless -%}
+        {{ 'section-password.css' | asset_url | stylesheet_tag }}
+        {{ 'base.css' | asset_url | stylesheet_tag }}
+        {{ 'component-list-social.css' | asset_url | stylesheet_tag }}
+        <script src="{{ 'global.js' | asset_url }}" defer="defer"></script>
+        <script src="{{ 'details-modal.js' | asset_url }}" defer="defer"></script>
+        <script src="{{ 'password-modal.js' | asset_url }}" defer="defer"></script>
+    </head>
+
+    <body class="password gradient">
+    <a class="skip-to-content-link button visually-hidden" href="#MainContent">
+        {{ 'accessibility.skip_to_text' | t }}
+    </a>
+
+    {% section 'main-password-header' %}
+
+    <main id="MainContent" class="password-main">
+        {{ content_for_layout }}
+    </main>
+    <footer>
+        {% section 'main-password-footer' %}
+    </footer>
+    <ul hidden>
+        <li id="a11y-new-window-message">{{ 'accessibility.link_messages.new_window' | t }}</li>
+    </ul>
+
+    <script>
+        // Add RTL-specific JavaScript
+        document.documentElement.setAttribute('dir', 'rtl');
+
+        // Ensure modals open from the correct side in RTL
+        document.addEventListener('DOMContentLoaded', function() {
+        const modals = document.querySelectorAll('.modal');
+        modals.forEach(modal => {
+            modal.style.transform = 'translateX(-100%)';
+        });
+        });
+    </script>
+    </body>
+    </html>

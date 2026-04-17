@@ -1,0 +1,140 @@
+:root {
+    --body-color--: #840931;
+    --body-color-2--: #ea1616;
+    --border-color--: #000;
+    --glass-color--: #225381;
+    --glass-color-2--: #71d4ec;
+    --glass-color-3--: #f7f7f7;
+}
+
+*,
+*::before
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: #ffde2a;
+}
+.player {
+    background-color: var(--body-color--);
+    position: absolute;
+    height: 200px;
+    width: 140px;
+    margin: auto;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    border: 10px solid var(--border-color--);
+    border-bottom: none;
+    border-radius: 60px 80px 0 0;
+    z-index: 1;
+}
+.player::after {
+    content: "";
+    position: absolute;
+    width: 92%;
+    height: 85%;
+    background-color: var(--body-color-2--);
+    top: 2.5px;
+    left: 6px;
+    border-radius: 58% 70% 28% 42% / 28% 56% 88% 89%;
+}
+.legs {
+    height: 50px;
+    width: 50px;
+    background-color: var(--body-color--);
+    position: absolute;
+    bottom: -60px;
+    left: -10px;
+    border: 10px solid var(--border-color--);
+    border-top: none;
+    border-radius: 0 0 22px 22px;
+    z-index: 1;
+}
+.legs::before {
+    content: "";
+    position: absolute;
+    height: 45px;
+    width: 50px;
+    background-color: var(--body-color--);
+    right: -100px;
+    border: 10px solid var(--border-color--);
+    border-top: none;
+    border-radius: 0 0 22px 22px;
+}
+.legs::after {
+    content: "";
+    position: absolute;
+    height: 10px;
+    width: 55px;
+    background-color: var(--border-color--);
+    top: -10px;
+    left: 50px;
+    border-radius: 0 0 10px 0;
+}
+.back {
+    position: absolute;
+    height: 120px;
+    width: 35px;
+    background-color: var(--body-color-2--);
+    border: 10px solid var(--border-color--);
+    left: -45px;
+    top: 65px;
+    border-right: none;
+    border-radius: 20px 0 0 20px;
+}
+.back::before {
+    content: "";
+    position: absolute;
+    height: 78px;
+    width: 26px;
+    background-color: var(--body-color--);
+    bottom: -0.5px;
+    left: -1px;
+    border-radius: 12px 0 0 8px;
+}
+.glass {
+    position: absolute;
+    height: 75px;
+    width: 110px;
+    background-color: var(--glass-color--);
+    z-index: 2;
+    top: 30px;
+    left: 40px;
+    border-radius: 25px 50px 30px 30px;
+    border: 10px solid var(--border-color--);
+}
+.glass::before {
+    content: "";
+    position: absolute;
+    width: 85%;
+    height: 65%;
+    background-color: var(--glass-color-2--);
+    border-radius: 0 28px 3px 30px;
+    right: 0;
+    top: 0;
+}
+.glass::after {
+    content: "";
+    position: absolute;
+    width: 45%;
+    height: 22%;
+    background-color: var(--glass-color-3--);
+    left: 39px;
+    top: 5px;
+    border-radius: 10px;
+    transform: rotate(6deg);
+}
+.shadow {
+    position: absolute;
+    height: 40px;
+    width: 210px;
+    background-color: rgba(153,130, 0, 0.2);
+    bottom: -60px;
+    right: -40;
+    border-radius: 50%;
+    z-index: 0;
+}
